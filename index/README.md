@@ -20,3 +20,6 @@
 - [凿冰是哪个季节，两种眼又怎样数](../topics/winter.md)
 - [两次温锅和两趟送饭](../topics/kitchen.md)
 - [从正月的灰囤到七夕的牛角](../topics/courtyard.md)
+- [正月十四，谁在马来之前开灶](../topics/parade.md)
+- [散场以后，盘子去了哪里](../topics/pavilion.md)
+- [太谷县志为什么不愿搜奇](../topics/taigu.md)

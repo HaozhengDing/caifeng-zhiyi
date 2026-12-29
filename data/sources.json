@@ -478,5 +478,73 @@
   "S-P32-2": {
     "name": "省志总目提要",
     "url": "https://shandong-chorography.org/database/fa01/section/4/article/82/"
+  },
+  "S-P38": {
+    "name": "乾隆《太谷县志》第三册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/NLC892-GBZX0301010569-249435_%28%E4%B9%BE%E9%9A%86%29%E5%A4%AA%E8%B0%B7%E7%B8%A3%E5%BF%97_%E5%85%AB%E5%8D%B7_%E7%AC%AC3%E5%86%8A.pdf"
+  },
+  "S-P38-2": {
+    "name": "乾隆《太谷县志》第一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NLC892-GBZX0301010569-249369_%28%E4%B9%BE%E9%9A%86%29%E5%A4%AA%E8%B0%B7%E7%B8%A3%E5%BF%97_%E5%85%AB%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf"
+  },
+  "S-P41": {
+    "name": "太谷艺人走访 · 赵伟",
+    "url": "https://fwzwhycyjzx.jzci.edu.cn/info/1091/3781.htm"
+  },
+  "S-P41-2": {
+    "name": "太谷县申报条目",
+    "url": "https://www.ihchina.cn/project_details/13314/"
+  },
+  "S-P42": {
+    "name": "农民日报 · 郭诗瑀",
+    "url": "https://xczx.news.cn/2023-02/03/c_1211724822.htm"
+  },
+  "S-P43": {
+    "name": "宝鸡市申报条目",
+    "url": "https://www.ihchina.cn/project_details/15019.html"
+  },
+  "S-P44": {
+    "name": "新华社 · 蔡馨逸、刘潇",
+    "url": "https://www.news.cn/20240301/9755e62c18264f239aa956957c3de400/c.html"
+  },
+  "S-P45": {
+    "name": "新华社 · 张申博",
+    "url": "https://www.news.cn/politics/20260303/b559017947d74ec5a917fad29b8109e2/c.html"
+  },
+  "S-P46": {
+    "name": "井陉县申报条目",
+    "url": "https://www.ihchina.cn/project_details/15020.html"
+  },
+  "S-P46-2": {
+    "name": "石家庄发布展播文字",
+    "url": "https://m.thepaper.cn/baijiahao_19554057"
+  },
+  "S-P47": {
+    "name": "传承人档案 · 杨凤山",
+    "url": "https://www.ihchina.cn/ccr_detail/3707/"
+  },
+  "S-P48": {
+    "name": "河北省文化和旅游厅",
+    "url": "https://whly.hebei.gov.cn/c/2012-12-21/558045.html"
+  },
+  "S-P48-2": {
+    "name": "中国非遗网 · 江晓雯",
+    "url": "https://www.ihchina.cn/art/detail/id/10125.html"
+  },
+  "S-P49": {
+    "name": "柳林县申报条目",
+    "url": "https://www.ihchina.cn/project_details/15073.html"
+  },
+  "S-P50": {
+    "name": "央广网 · 柳林元宵",
+    "url": "https://www.cnr.cn/sx/dslb/ll/20240225/t20240225_526608306.shtml"
+  },
+  "S-P51": {
+    "name": "吕梁新闻网 · 冯海砚",
+    "url": "https://www.sxllnews.cn/2024-02/29/3_177848.html"
+  },
+  "S-P53": {
+    "name": "传承人档案 · 白有厚",
+    "url": "https://www.ihchina.cn/ccr_detail/3670.html"
   }
 }

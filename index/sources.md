@@ -126,3 +126,20 @@
 | [S-P31-2 · 市志第七册提要](https://shandong-chorography.org/database/fa01/section/4/article/95/) | shandong-chorography.org | [P31　送小饭，济南志书怎样解释](../cards/P31.md) |
 | [S-P32 · 《山东省志·民俗志》回门](https://shandong-chorography.org/database/a/section/81/article/169/) | shandong-chorography.org | [P32　回门路远，可否到近处坐一坐](../cards/P32.md) |
 | [S-P32-2 · 省志总目提要](https://shandong-chorography.org/database/fa01/section/4/article/82/) | shandong-chorography.org | [P32　回门路远，可否到近处坐一坐](../cards/P32.md) |
+| [S-P38 · 乾隆《太谷县志》第三册](https://upload.wikimedia.org/wikipedia/commons/2/2b/NLC892-GBZX0301010569-249435_%28%E4%B9%BE%E9%9A%86%29%E5%A4%AA%E8%B0%B7%E7%B8%A3%E5%BF%97_%E5%85%AB%E5%8D%B7_%E7%AC%AC3%E5%86%8A.pdf) | upload.wikimedia.org | [P38　太谷人为何走上千里谋生](../cards/P38.md)　[P39　富户的衣箱与平日穿的衣服](../cards/P39.md)　[P40　写物产要不要搜罗奇物](../cards/P40.md) |
+| [S-P38-2 · 乾隆《太谷县志》第一册](https://upload.wikimedia.org/wikipedia/commons/0/0a/NLC892-GBZX0301010569-249369_%28%E4%B9%BE%E9%9A%86%29%E5%A4%AA%E8%B0%B7%E7%B8%A3%E5%BF%97_%E5%85%AB%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf) | upload.wikimedia.org | [P38　太谷人为何走上千里谋生](../cards/P38.md) |
+| [S-P41 · 太谷艺人走访 · 赵伟](https://fwzwhycyjzx.jzci.edu.cn/info/1091/3781.htm) | fwzwhycyjzx.jzci.edu.cn | [P41　铁锹厂与一个秧歌演员的去留](../cards/P41.md) |
+| [S-P41-2 · 太谷县申报条目](https://www.ihchina.cn/project_details/13314/) | www.ihchina.cn | [P41　铁锹厂与一个秧歌演员的去留](../cards/P41.md) |
+| [S-P42 · 农民日报 · 郭诗瑀](https://xczx.news.cn/2023-02/03/c_1211724822.htm) | xczx.news.cn | [P42　扛桩人一家怎样排练杨家将](../cards/P42.md) |
+| [S-P43 · 宝鸡市申报条目](https://www.ihchina.cn/project_details/15019.html) | www.ihchina.cn | [P43　一转社火数的是什么](../cards/P43.md) |
+| [S-P44 · 新华社 · 蔡馨逸、刘潇](https://www.news.cn/20240301/9755e62c18264f239aa956957c3de400/c.html) | www.news.cn | [P44　黄花峪巡游之前和卸装之后](../cards/P44.md) |
+| [S-P45 · 新华社 · 张申博](https://www.news.cn/politics/20260303/b559017947d74ec5a917fad29b8109e2/c.html) | www.news.cn | [P45　马未到村，谁先开了灶](../cards/P45.md) |
+| [S-P46 · 井陉县申报条目](https://www.ihchina.cn/project_details/15020.html) | www.ihchina.cn | [P46　桃林坪花脸社火，不说唱怎样辨认故事](../cards/P46.md) |
+| [S-P46-2 · 石家庄发布展播文字](https://m.thepaper.cn/baijiahao_19554057) | m.thepaper.cn | [P46　桃林坪花脸社火，不说唱怎样辨认故事](../cards/P46.md) |
+| [S-P47 · 传承人档案 · 杨凤山](https://www.ihchina.cn/ccr_detail/3707/) | www.ihchina.cn | [P47　从跟队到被推为师傅](../cards/P47.md) |
+| [S-P48 · 河北省文化和旅游厅](https://whly.hebei.gov.cn/c/2012-12-21/558045.html) | whly.hebei.gov.cn | [P48　灯盏排完字，队伍从哪里进堡](../cards/P48.md) |
+| [S-P48-2 · 中国非遗网 · 江晓雯](https://www.ihchina.cn/art/detail/id/10125.html) | www.ihchina.cn | [P48　灯盏排完字，队伍从哪里进堡](../cards/P48.md) |
+| [S-P49 · 柳林县申报条目](https://www.ihchina.cn/project_details/15073.html) | www.ihchina.cn | [P49　街巷轮值的柳林盘子会](../cards/P49.md) |
+| [S-P50 · 央广网 · 柳林元宵](https://www.cnr.cn/sx/dslb/ll/20240225/t20240225_526608306.shtml) | www.cnr.cn | [P50　转九曲时从门的哪一面读节气](../cards/P50.md) |
+| [S-P51 · 吕梁新闻网 · 冯海砚](https://www.sxllnews.cn/2024-02/29/3_177848.html) | www.sxllnews.cn | [P51　什么时候分面供，什么时候才拆盘](../cards/P51.md)　[P52　一座盘子做多久，用旧了怎么办](../cards/P52.md)　[P53　既当社首，又给盘子画画](../cards/P53.md)　[P54　雷家前头的盘子，图注怎样定名](../cards/P54.md) |
+| [S-P53 · 传承人档案 · 白有厚](https://www.ihchina.cn/ccr_detail/3670.html) | www.ihchina.cn | [P53　既当社首，又给盘子画画](../cards/P53.md) |
