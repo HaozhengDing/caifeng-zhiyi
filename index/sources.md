@@ -1,0 +1,105 @@
+# 出处反查
+
+[采风志异](../README.md)　·　[目录](../index/README.md)　·　[读分与核证](../docs/criteria.md)
+
+同一文献的多个载体可各有入口。一项入口只登记一次。页码在记录卡中。
+
+| 来源入口 | 站点 | 记录 |
+| --- | --- | --- |
+| [S-A1 · 出处](https://www.cflac.org.cn/gn/201210/t20121031_154295.html) | www.cflac.org.cn | [A1　中国民协口头文学遗产数字化工程综述](../cards/A1.md) |
+| [S-A2 · 出处](https://www.yadsfz.org.cn/news/dsfz_0702/2022418/3871.html) | www.yadsfz.org.cn | [A2　甘溪坡茶马古道](../cards/A2.md) |
+| [S-A3 · 识典古籍转写](https://www.shidianguji.com/book/CADAL11203361/chapter/1lmw3bz8y7gab) | www.shidianguji.com | [A3　落圣祠的女神与上元祈谷](../cards/A3.md) |
+| [S-A3-2 · 卷八书影](https://upload.wikimedia.org/wikipedia/commons/0/00/NLC403-312001082359-109468_%E5%A4%A9%E5%85%A8%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%92%B8%E8%B1%908%E5%B9%B4%281858%29_%E5%8D%B7%E5%85%AB.pdf) | upload.wikimedia.org | [A3　落圣祠的女神与上元祈谷](../cards/A3.md) |
+| [S-A3-3 · 另一馆藏条目](https://commons.wikimedia.org/wiki/File%3ANLC403-312001082359-52410_%E5%A4%A9%E5%85%A8%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%92%B8%E8%B1%908%E5%B9%B4%281858%29_%E5%8D%B7%E5%85%AB.pdf) | commons.wikimedia.org | [A3　落圣祠的女神与上元祈谷](../cards/A3.md) |
+| [S-B1 · 出处](https://www.thepaper.cn/newsDetail_forward_28305084) | www.thepaper.cn | [B1　甘溪坡老背夫的背茶往事](../cards/B1.md) |
+| [S-B2 · 出处](https://m.thepaper.cn/newsDetail_forward_23806167) | m.thepaper.cn | [B2　川藏茶马古道上的背夫](../cards/B2.md) |
+| [S-B3 · 出处](https://www.xinhuanet.com/politics/2019-05/17/c_1124506340.htm) | www.xinhuanet.com | [B3　一路“背”歌](../cards/B3.md) |
+| [S-B4 · 出处](https://www.ihchina.cn/project_details/14625.html) | www.ihchina.cn | [B4　南路边茶制作技艺](../cards/B4.md) |
+| [S-B5 · 出处](https://www.cnmuseum.com/cn/category/2509/0378-1.htm) | www.cnmuseum.com | [B5　打箭炉的锅庄业](../cards/B5.md) |
+| [S-C1 · 出处](https://www.sohu.com/a/320636973_743181) | www.sohu.com | [C1　天全牛儿灯](../cards/C1.md) |
+| [S-C2 · 出处](https://tv.cctv.com/2023/03/15/VIDE8VoBLoaaAs5yMX29VW93230315.shtml) | tv.cctv.com | [C2　荥经竹号](../cards/C2.md) |
+| [S-C3 · 出处](https://www.ihchina.cn/project_details/12938.html) | www.ihchina.cn | [C3　甘孜锅庄](../cards/C3.md) |
+| [S-C4 · UNESCO 影片资料](https://ich.unesco.org/en/video/19051) | ich.unesco.org | [C4　拉达克佛教诵唱](../cards/C4.md) |
+| [S-C4-2 · 影片页面](https://www.youtube.com/watch?v=0CvWZvoIqws) | www.youtube.com | [C4　拉达克佛教诵唱](../cards/C4.md) |
+| [S-C5 · 项目说明](https://www.ihchina.cn/humai.html) | www.ihchina.cn | [C5　蒙古族呼麦歌唱艺术](../cards/C5.md) |
+| [S-C5-2 · 节目页](https://tv.cctv.com/2023/08/27/VIDEOkGp8jkFPn1FkXsb9Uq1230827.shtml) | tv.cctv.com | [C5　蒙古族呼麦歌唱艺术](../cards/C5.md) |
+| [S-D1 · 出处](https://www.shidianguji.com/book/7504584091841331239/chapter/1l3yxzg1z5r8j) | www.shidianguji.com | [D1　三堰怎样轮放](../cards/D1.md) |
+| [S-D2 · 文献 PDF](https://api.pageplace.de/preview/DT0400.9780804767651_A29849647/preview-9780804767651_A29849647.pdf) | api.pageplace.de | [D2　Miraculous Response](../cards/D2.md) |
+| [S-E1 · 文库转写](https://zh.wikisource.org/zh-hant/莊子/齊物論) | zh.wikisource.org | [E1　罔两问景](../cards/E1.md) |
+| [S-E2 · 文库转写](https://zh.wikisource.org/zh-hant/仙佛奇蹤/卷一) | zh.wikisource.org | [E2　刘晨与阮肇](../cards/E2.md) |
+| [S-E3 · 文库转写](https://zh.wikisource.org/zh/祝福) | zh.wikisource.org | [E3　祝福](../cards/E3.md) |
+| [S-E4 · 出处](https://www.hplovecraft.com/writings/texts/essays/nwwf.aspx) | www.hplovecraft.com | [E4　Notes on Writing Weird Fiction](../cards/E4.md) |
+| [S-E5 · 出处](https://www.hplovecraft.com/WRITINGS/texts/fiction/cc.aspx) | www.hplovecraft.com | [E5　克苏鲁的呼唤](../cards/E5.md) |
+| [S-E6 · 出处](https://www.hplovecraft.com/writings/texts/fiction/cs.aspx) | www.hplovecraft.com | [E6　星之彩](../cards/E6.md) |
+| [S-E7 · 出处](https://www.gutenberg.org/files/11438/11438-h/11438-h.htm) | www.gutenberg.org | [E7　柳林](../cards/E7.md) |
+| [S-F1 · 出处](https://84000.co/translation/toh138) | 84000.co | [F1　The Ratnaketu Dhāraṇī](../cards/F1.md) |
+| [S-F2 · 出处](https://www.ihchina.cn/project_details/20187.html) | www.ihchina.cn | [F2　德格印经院雕版印刷技艺](../cards/F2.md) |
+| [S-F3 · 出处](https://rubinmuseum.org/collection/c2006-66-135/) | rubinmuseum.org | [F3　Dorje Lekpa](../cards/F3.md) |
+| [S-G1 · 文献 PDF](https://ich.unesco.org/doc/src/Ethics__.pdf) | ich.unesco.org | [G1　非遗保护伦理原则](../cards/G1.md) |
+| [S-G2 · 出处](https://oralhistory.org/oha-core-principles/) | oralhistory.org | [G2　OHA Core Principles](../cards/G2.md) |
+| [S-G3 · 出处](https://www.dpconline.org/handbook/organisational-activities/creating-digital-materials) | www.dpconline.org | [G3　Creating digital materials](../cards/G3.md) |
+| [S-H1 · 识典古籍转写](https://www.shidianguji.com/zh/book/CADAL11203179/chapter/1l5dpzgl5kxlb) | www.shidianguji.com | [H1　中秋黄昏的镜听](../cards/H1.md)　[H2　婚前告祖与丧礼奠茗](../cards/H2.md)　[H3　谁从天全背茶到打箭炉](../cards/H3.md) |
+| [S-H1-2 · 40445 本书影](https://upload.wikimedia.org/wikipedia/commons/9/93/NLC403-312001082359-40445_%E5%A4%A9%E5%85%A8%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%92%B8%E8%B1%908%E5%B9%B4%281858%29_%E5%8D%B7%E4%BA%8C.pdf) | upload.wikimedia.org | [H1　中秋黄昏的镜听](../cards/H1.md) |
+| [S-H1-3 · 88234 本书影](https://upload.wikimedia.org/wikipedia/commons/2/22/NLC403-312001082359-88234_%E5%A4%A9%E5%85%A8%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%92%B8%E8%B1%908%E5%B9%B4%281858%29_%E5%8D%B7%E4%BA%8C.pdf) | upload.wikimedia.org | [H1　中秋黄昏的镜听](../cards/H1.md)　[H2　婚前告祖与丧礼奠茗](../cards/H2.md)　[H3　谁从天全背茶到打箭炉](../cards/H3.md) |
+| [S-H4 · 出处](https://news.sina.com.cn/o/2005-10-30/04327305508s.shtml) | news.sina.com.cn | [H4　李忠全唱起姑嫂等人归](../cards/H4.md) |
+| [S-H5 · 文献 PDF](https://liter.sicnu.edu.cn/files/636565500227127224/news/638474902040617767.pdf) | liter.sicnu.edu.cn | [H5　天全话里的“钉”和“听”](../cards/H5.md) |
+| [S-H6 · 出处](https://cbgc.scol.com.cn/news/3700193) | cbgc.scol.com.cn | [H6　背家子和没有拍下的一家人](../cards/H6.md) |
+| [S-H7 · 出处](https://www.yadsfz.org.cn/news/dsfz_0701/20211022/2643.html) | www.yadsfz.org.cn | [H7　荥经姜家院落的几个名字](../cards/H7.md) |
+| [S-H8 · 出处](https://www.cntv.cn/program/witness/topic/geography/C12888/20040907/100760.shtml) | www.cntv.cn | [H8　巴塘家里的木茶筒](../cards/H8.md) |
+| [S-D3 · 文献 PDF](https://www.xhuqk.com/xhdxxbzskb/cn/article/pdf/preview/10.19642/j.issn.1672-8505.2013.04.007.pdf) | www.xhuqk.com | [D3　如何计亩分水](../cards/D3.md) |
+| [S-D4 · 文献 PDF](https://www.scsqw.cn/upload/main/contentmanage/article/file/201702082129543938.pdf) | www.scsqw.cn | [D4　一炷香量的是哪块田](../cards/D4.md) |
+| [S-K1 · 文献 PDF](https://escholarship.org/content/qt1h39c46v/qt1h39c46v.pdf) | escholarship.org | [K1　几条路都经过天全](../cards/K1.md) |
+| [S-K2 · 文献 PDF](https://escholarship.org/content/qt80t88558/qt80t88558.pdf) | escholarship.org | [K2　常客出钱替主人重建锅庄](../cards/K2.md) |
+| [S-K3 · 出处](https://sociologyol.ruc.edu.cn/shxyj/fzshx/qtfz/9900430e751e447e85ba905d4c98da2f.htm) | sociologyol.ruc.edu.cn | [K3　认房名还是认来客](../cards/K3.md) |
+| [S-K4 · 文献 PDF](https://tile.loc.gov/storage-services/service/asian/asiantoha/H_0007_04_Transcriptions/H_0007_04.pdf) | tile.loc.gov | [K4　从理塘去打箭炉](../cards/K4.md) |
+| [S-K5 · 文献 PDF](https://www.tibetoralhistory.org/Interviews/36D_Thupten_Woeser.pdf) | www.tibetoralhistory.org | [K5　去康定，除了买卖还办什么](../cards/K5.md) |
+| [S-K6 · 论文](https://journals.openedition.org/emscat/pdf/2805) | journals.openedition.org | [K6　塔公的十三户，谁算一户](../cards/K6.md) |
+| [S-K6-2 · DOI](https://doi.org/10.4000/emscat.2805) | doi.org | [K6　塔公的十三户，谁算一户](../cards/K6.md) |
+| [S-K7 · 文献 PDF](https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_45_03.pdf) | himalaya.socanth.cam.ac.uk | [K7　塔公留下的是哪一尊像](../cards/K7.md) |
+| [S-K8 · 文献 PDF](https://repository.dl.itc.u-tokyo.ac.jp/record/2002787/files/ggr_e043005.pdf) | repository.dl.itc.u-tokyo.ac.jp | [K8　塔公藏语里的兔子和老虎](../cards/K8.md) |
+| [S-K9 · 出处](https://dspace.ut.ee/bitstreams/a7a450e4-d8b3-41c3-9497-feb0eeb7c044/download) | dspace.ut.ee | [K9　听见谁叫，都先别答](../cards/K9.md) |
+| [S-K10 · 出处](https://www.mdpi.com/2077-1444/16/5/539) | www.mdpi.com | [K10　一句话如何说出一家人的窘迫](../cards/K10.md) |
+| [S-K11 · 出处](https://elararchive.org/blog/2023/06/20/community-member-bios-wang-baobao-chen-wei/) | elararchive.org | [K11　家传的旧书为什么不卖](../cards/K11.md) |
+| [S-H9 · 出处](https://www.mztoday.gov.cn/show/30232.html) | www.mztoday.gov.cn | [H9　蚕女庙和一座没有找到的坟](../cards/H9.md) |
+| [S-M1 · 文库转写](https://zh.wikisource.org/zh/鏡聽詞) | zh.wikisource.org | [M1　镜听词](../cards/M1.md) |
+| [S-M2 · 文库卷七](https://zh.wikisource.org/wiki/聊齋志異/第07卷) | zh.wikisource.org | [M2　镜听](../cards/M2.md) |
+| [S-M2-2 · 三元堂刻本书影](https://upload.wikimedia.org/wikipedia/commons/5/58/NCPSSD-70026872_%E8%81%8A%E9%BD%8B%E5%BF%97%E7%95%B0%E4%B8%8D%E5%88%86%E5%8D%B7_%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%86%8C.pdf) | upload.wikimedia.org | [M2　镜听](../cards/M2.md) |
+| [S-M3 · 文库转写](https://zh.wikisource.org/wiki/申報/1883/03/01) | zh.wikisource.org | [M3　镜听佳话](../cards/M3.md) |
+| [S-M4 · 文库转写](https://zh.wikisource.org/zh-hant/社戲) | zh.wikisource.org | [M4　社戏](../cards/M4.md) |
+| [S-M5 · 出处](https://www.gutenberg.org/files/23172/23172-h/23172-h.htm) | www.gutenberg.org | [M5　The Damned Thing](../cards/M5.md) |
+| [S-M6 · 出处](https://www.gutenberg.org/files/1210/1210-h/1210-h.htm) | www.gutenberg.org | [M6　雪女](../cards/M6.md) |
+| [S-W1 · 文库转写](https://zh.wikisource.org/zh-hant/續齊諧記) | zh.wikisource.org | [W1　永平铜盘](../cards/W1.md) |
+| [S-W2 · 《太平广记》卷四七九](https://zh.wikisource.org/zh-hant/太平廣記/卷第479) | zh.wikisource.org | [W2　蚕女，究竟谁许的婚](../cards/W2.md) |
+| [S-W2-2 · 《搜神记》卷十四](https://zh.wikisource.org/zh/搜神記/第14卷) | zh.wikisource.org | [W2　蚕女，究竟谁许的婚](../cards/W2.md) |
+| [S-W3 · 文库转写](https://zh.wikisource.org/zh-hant/離魂記) | zh.wikisource.org | [W3　离魂记](../cards/W3.md) |
+| [S-W4 · 文库转写](https://zh.wikisource.org/zh-hans/夷堅志/支丁06) | zh.wikisource.org | [W4　成都鬼哭](../cards/W4.md)　[W5　成都赵郡王](../cards/W5.md) |
+| [S-W6 · 文库转写](https://zh.wikisource.org/zh-hant/太平廣記/卷第016) | zh.wikisource.org | [W6　杜子春](../cards/W6.md) |
+| [S-W7 · 文库转写](https://zh.wikisource.org/zh-hant/剪燈新話/3) | zh.wikisource.org | [W7　永州野庙记](../cards/W7.md) |
+| [S-W8 · 文库转写](https://zh.wikisource.org/zh-hant/聊齋志異/第04卷) | zh.wikisource.org | [W8　促织](../cards/W8.md) |
+| [S-W9 · 文库转写](https://zh.wikisource.org/zh-hans/子不語/卷4) | zh.wikisource.org | [W9　鬼有三技过此鬼道乃穷](../cards/W9.md) |
+| [S-P01 · 机构条目](https://www.ihchina.cn/Article/Index/detail?id=14425) | www.ihchina.cn | [P01　赫哲族鱼皮制作技艺](../cards/P01.md) |
+| [S-P02 · 机构条目](https://www.ihchina.cn/project_details/20052.html) | www.ihchina.cn | [P02　黎族传统纺染织绣技艺](../cards/P02.md) |
+| [S-P03 · 机构条目](https://www.ihchina.cn/project_details/15028) | www.ihchina.cn | [P03　鄂尔多斯婚礼](../cards/P03.md) |
+| [S-P04 · 机构条目](https://www.ihchina.cn/project_details/20211) | www.ihchina.cn | [P04　端午节（屈原故里端午习俗）](../cards/P04.md) |
+| [S-P05 · 机构条目](https://www.ihchina.cn/project_details/15155.html) | www.ihchina.cn | [P05　民间信俗（闽台送王船）](../cards/P05.md) |
+| [S-P06 · 机构条目](https://www.ihchina.cn/project_details/15296.html) | www.ihchina.cn | [P06　网船会](../cards/P06.md) |
+| [S-P07 · 机构条目](https://www.ihchina.cn/art/detail/id/15080.html) | www.ihchina.cn | [P07　元宵节（九曲黄河灯俗）](../cards/P07.md) |
+| [S-P08 · 机构条目](https://www.ihchina.cn/project_details/15291.html) | www.ihchina.cn | [P08　祭寨神林](../cards/P08.md) |
+| [S-P09 · 机构条目](https://www.ihchina.cn/project_details/15011.html) | www.ihchina.cn | [P09　新疆维吾尔族麦西热甫（维吾尔族塔合麦西热甫）](../cards/P09.md) |
+| [S-P10 · 机构条目](https://www.shantou.gov.cn/cnst/zdly/whjgxxgk/whgwzgwgk/content/post_1800233.html) | www.shantou.gov.cn | [P10　出花园](../cards/P10.md) |
+| [S-P11 · 机构条目](https://www.ihchina.cn/project_details/14916.html) | www.ihchina.cn | [P11　端午节（汨罗江畔端午习俗）](../cards/P11.md) |
+| [S-P12 · 机构条目](https://www.ihchina.cn/project_details/20213.html) | www.ihchina.cn | [P12　端午节（西塞神舟会）](../cards/P12.md) |
+| [S-Z01 · 文库转写](https://zh.wikisource.org/wiki/搜神記/第11卷) | zh.wikisource.org | [Z01　〔韩凭夫妇〕](../cards/Z01.md) |
+| [S-Z02 · 文库转写](https://zh.wikisource.org/zh-hant/搜神記/第19卷) | zh.wikisource.org | [Z02　〔李寄斩蛇〕](../cards/Z02.md) |
+| [S-Z03 · 文库通行转写](https://zh.wikisource.org/zh/酉陽雜俎/續集/卷一) | zh.wikisource.org | [Z03　〔叶限〕](../cards/Z03.md) |
+| [S-Z03-2 · 文库四部丛刊本转写](https://zh.wikisource.org/zh/唐段少卿酉陽雜俎_%28四部叢刊本%29/續集卷第一) | zh.wikisource.org | [Z03　〔叶限〕](../cards/Z03.md) |
+| [S-Z04 · 文库转写](https://zh.wikisource.org/zh/南柯太守傳) | zh.wikisource.org | [Z04　南柯太守传](../cards/Z04.md) |
+| [S-Z05 · 文库转写](https://zh.wikisource.org/zh-hant/太平廣記/卷第321) | zh.wikisource.org | [Z05　宋定伯](../cards/Z05.md) |
+| [S-Z06 · 文库转写](https://zh.wikisource.org/wiki/夢溪筆談/卷21) | zh.wikisource.org | [Z06　〔扬州明珠〕](../cards/Z06.md) |
+| [S-Z07 · 文库转写](https://zh.wikisource.org/zh-hant/夷堅志/三志壬05) | zh.wikisource.org | [Z07　黄子由魁梦](../cards/Z07.md) |
+| [S-Z08 · 文库转写](https://zh.wikisource.org/zh-hant/輟耕錄/卷06) | zh.wikisource.org | [Z08　鬼赃](../cards/Z08.md) |
+| [S-Z09 · 文库转写](https://zh.wikisource.org/zh/輟耕錄/卷15) | zh.wikisource.org | [Z09　塔影入屋](../cards/Z09.md) |
+| [S-Z10 · 文库转写](https://zh.wikisource.org/zh-hant/輟耕錄/卷22) | zh.wikisource.org | [Z10　虎祸](../cards/Z10.md) |
+| [S-Z11 · 文库转写](https://zh.wikisource.org/zh-hans/剪燈新話/2) | zh.wikisource.org | [Z11　牡丹灯记](../cards/Z11.md) |
+| [S-Z12 · 文库转写](https://zh.wikisource.org/zh-hant/聊齋志異/第01卷) | zh.wikisource.org | [Z12　劳山道士](../cards/Z12.md) |
+| [S-Z13 · 文库转写](https://zh.wikisource.org/zh-hant/閱微草堂筆記/卷1) | zh.wikisource.org | [Z13　〔老学究问书光〕](../cards/Z13.md) |
