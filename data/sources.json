@@ -1854,5 +1854,349 @@
   "S-Z231-2": {
     "name": "台湾大学图书馆藏本 · 1925 年著录",
     "url": "https://commons.wikimedia.org/wiki/File:NTUL-9910005851_二十史朔閏表.pdf"
+  },
+  "S-Z234": {
+    "name": "四库本《淮南鸿烈解》卷四至七",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06067228_淮南鴻烈解·卷四~卷七.djvu"
+  },
+  "S-Z234-2": {
+    "name": "《淮南鸿烈解》卷六 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706"
+  },
+  "S-Z234-3": {
+    "name": "《淮南子》览冥训 · 分篇本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90/%E8%A6%BD%E5%86%A5%E8%A8%93"
+  },
+  "S-Z235": {
+    "name": "四库本《淮南鸿烈解》卷八至十",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06067229_淮南鴻烈解·卷八~卷十.djvu"
+  },
+  "S-Z235-2": {
+    "name": "《淮南鸿烈解》卷十 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710"
+  },
+  "S-Z235-3": {
+    "name": "《淮南子》缪称训 · 分篇本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90/%E7%B9%86%E7%A8%B1%E8%A8%93"
+  },
+  "S-Z236": {
+    "name": "四库本《说苑》卷九至十二",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06071386_說苑·卷九~卷十二.djvu"
+  },
+  "S-Z236-2": {
+    "name": "《说苑》卷十一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AA%AC%E8%8B%91_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B711"
+  },
+  "S-Z236-3": {
+    "name": "《说苑》卷十一 · 善说",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AA%AA%E8%8B%91/%E5%8D%B711"
+  },
+  "S-Z237": {
+    "name": "四部丛刊三编 · 《太平御览》第八十五册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian318-李昉-太平御覽-136-085.djvu"
+  },
+  "S-Z237-2": {
+    "name": "《太平御览》卷五七八 · 琴",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0578"
+  },
+  "S-Z238": {
+    "name": "《太平御览》卷五七九 · 琴",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0579"
+  },
+  "S-Z239": {
+    "name": "《论衡》四部丛刊本第二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0434-王充-論衡-8-2.djvu"
+  },
+  "S-Z239-2": {
+    "name": "《论衡》感虚篇第十九",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1/19"
+  },
+  "S-Z240": {
+    "name": "《论衡》变动篇第四十三",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1/43"
+  },
+  "S-Z240-2": {
+    "name": "《论衡》四部丛刊本卷十五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%BA%94"
+  },
+  "S-Z241": {
+    "name": "《论衡》明雩篇第四十五",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1/45"
+  },
+  "S-Z246": {
+    "name": "四库本《淮南鸿烈解》卷一至三",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06067227_淮南鴻烈解·卷一~卷三.djvu"
+  },
+  "S-Z246-2": {
+    "name": "《淮南鸿烈解》卷三 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B703"
+  },
+  "S-Z246-3": {
+    "name": "《淮南子》天文训 · 分篇本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%A4%A9%E6%96%87%E8%A8%93"
+  },
+  "S-Z250": {
+    "name": "四部丛刊本郭象注《南华真经》第四册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0537-郭象-南華真經-5-4.djvu"
+  },
+  "S-Z250-2": {
+    "name": "《庄子》杂篇 · 徐无鬼",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%8E%8A%E5%AD%90/%E5%BE%90%E7%84%A1%E9%AC%BC"
+  },
+  "S-Z252": {
+    "name": "《论衡》四部丛刊本卷十六转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD"
+  },
+  "S-Z252-2": {
+    "name": "《论衡》四库本卷十六转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B716"
+  },
+  "S-Z254": {
+    "name": "四部丛刊三编 · 《太平御览》第五册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian238-李昉-太平御覽-136-005.djvu"
+  },
+  "S-Z254-2": {
+    "name": "《太平御览》卷七 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%83"
+  },
+  "S-Z254-3": {
+    "name": "《太平御览》卷七 · 星下",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0007"
+  },
+  "S-Z255": {
+    "name": "四部丛刊三编 · 《太平御览》第一三〇册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian363-李昉-太平御覽-136-130.djvu"
+  },
+  "S-Z255-2": {
+    "name": "《太平御览》卷九三八 · 鲸鲵鱼",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0938"
+  },
+  "S-Z262": {
+    "name": "《史记》卷六 · 秦始皇本纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+  },
+  "S-Z263": {
+    "name": "四库本《说苑》卷十三至十七",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06071387_說苑·卷十三~卷十七.djvu"
+  },
+  "S-Z263-2": {
+    "name": "《说苑》卷十七 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AA%AC%E8%8B%91_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B717"
+  },
+  "S-Z263-3": {
+    "name": "《说苑》卷十七 · 杂言",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AA%AA%E8%8B%91/%E5%8D%B717"
+  },
+  "S-Z268": {
+    "name": "《春秋左氏传》庄公七年",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%8E%8A%E5%85%AC"
+  },
+  "S-Z269": {
+    "name": "《春秋公羊传》庄公七年",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E8%8E%8A%E5%85%AC"
+  },
+  "S-Z270": {
+    "name": "《春秋穀梁传》庄公七年",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E8%8E%8A%E5%85%AC"
+  },
+  "S-Z271": {
+    "name": "《汉书》五行志 · 星孛",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8/%E5%8D%B7027%E4%B8%8B%E4%B9%8B%E4%B8%8B"
+  },
+  "S-Z272": {
+    "name": "《汉书》卷二十六 · 天文志",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8/%E5%8D%B7026"
+  },
+  "S-Z256": {
+    "name": "《古今注》卷中 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%A4%E4%BB%8A%E6%B3%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%AD"
+  },
+  "S-Z262-2": {
+    "name": "《史记集解》卷六 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E9%9B%86%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7006"
+  },
+  "S-Z262-3": {
+    "name": "四库本《史记集解》卷六至七",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06054541_史記集解·卷六~卷七.djvu"
+  },
+  "S-Z268-2": {
+    "name": "《春秋经传集解》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0025-杜預-春秋經傳集解-6-1.djvu"
+  },
+  "S-Z268-3": {
+    "name": "《春秋经传集解》卷三 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E7%B6%93%E5%82%B3%E9%9B%86%E8%A7%A3_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z268-4": {
+    "name": "四库本《春秋左传注疏》卷七至八",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06050391_春秋左傳注疏·卷七~卷八.djvu"
+  },
+  "S-Z268-5": {
+    "name": "《春秋左传注疏》卷七 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%B3%A8%E7%96%8F_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B707"
+  },
+  "S-Z268-6": {
+    "name": "《春秋左传正义》卷七",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9/%E5%8D%B707"
+  },
+  "S-Z269-2": {
+    "name": "《春秋公羊经传解诂》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0031-何休-春秋公羊經傳解詁-3-1.djvu"
+  },
+  "S-Z269-3": {
+    "name": "《春秋公羊经传解诂》卷三 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E7%B6%93%E5%82%B3%E8%A7%A3%E8%A9%81_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z270-2": {
+    "name": "《春秋穀梁传》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0034-范甯-春秋穀梁傳-2-1.djvu"
+  },
+  "S-Z270-3": {
+    "name": "《春秋穀梁传》卷三 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z273": {
+    "name": "《春秋经传集解》四部丛刊本第二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0026-杜預-春秋經傳集解-6-2.djvu"
+  },
+  "S-Z273-2": {
+    "name": "《春秋经传集解》卷六 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E7%B6%93%E5%82%B3%E9%9B%86%E8%A7%A3_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%85%AD"
+  },
+  "S-Z273-3": {
+    "name": "《春秋左氏传》僖公",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC"
+  },
+  "S-Z274": {
+    "name": "《论语》先进第十一",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%88%E9%80%B2%E7%AC%AC%E5%8D%81%E4%B8%80"
+  },
+  "S-Z274-2": {
+    "name": "《论语注疏》卷十一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E%E6%B3%A8%E7%96%8F_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B711"
+  },
+  "S-Z275": {
+    "name": "四库本《史记集解》卷一至三",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06054539_史記集解·卷一~卷三.djvu"
+  },
+  "S-Z275-2": {
+    "name": "《史记集解》卷三 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E9%9B%86%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7003"
+  },
+  "S-Z275-3": {
+    "name": "《史记》卷三 · 殷本纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+  },
+  "S-Z278": {
+    "name": "郭象注《南华真经》四部丛刊本第二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0535-郭象-南華真經-5-2.djvu"
+  },
+  "S-Z278-2": {
+    "name": "《庄子》大宗师",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%8E%8A%E5%AD%90/%E5%A4%A7%E5%AE%97%E5%B8%AB"
+  },
+  "S-Z279": {
+    "name": "王逸章句、洪兴祖补注《楚辞》四部丛刊本第三册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0579-王逸-楚辭-5-3.djvu"
+  },
+  "S-Z279-2": {
+    "name": "《楚辞》远游",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%A5%9A%E8%BE%AD/%E9%81%A0%E9%81%8A"
+  },
+  "S-Z280": {
+    "name": "四库本《史记集解》卷二十四至二十七",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06054547_史記集解·卷二十四~卷二十七.djvu"
+  },
+  "S-Z280-2": {
+    "name": "《史记集解》卷二十七 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E9%9B%86%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7027"
+  },
+  "S-Z280-3": {
+    "name": "《史记》卷二十七 · 天官书",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7027"
+  },
+  "S-Z281": {
+    "name": "《春秋左传注疏》卷十三 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%B3%A8%E7%96%8F_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B713"
+  },
+  "S-Z274-3": {
+    "name": "文渊阁四库全书第195册 · 《论语注疏》",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0195冊.djvu"
+  },
+  "S-Z283": {
+    "name": "韩国东洋古典综合数据库 · 《说苑》杂言二十四韩译、译注",
+    "url": "https://db.cyberseodang.or.kr/front/sabuList/BookMain.do?bnCode=jti_3a0102&titleId=C298"
+  },
+  "S-Z284": {
+    "name": "《说苑》四部丛刊本第五册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0331-劉向-説苑-6-5.djvu"
+  },
+  "S-Z284-2": {
+    "name": "《说苑》卷十七 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AA%AC%E8%8B%91_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%B8%83"
+  },
+  "S-Z285": {
+    "name": "卢文弨《群书拾补》丛书集成初编本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/NLC416-06jh006744-1481_%E7%BE%A4%E6%9B%B8%E6%8B%BE%E8%A3%9C.pdf"
+  },
+  "S-Z285-2": {
+    "name": "《群书拾补》排印本 · NLC 书目转录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANLC416-06jh006744-1481_%E7%BE%A4%E6%9B%B8%E6%8B%BE%E8%A3%9C.pdf"
+  },
+  "S-Z285-3": {
+    "name": "《群书拾补》卷二十三 · 识典古籍转写",
+    "url": "https://www.shidianguji.com/zh/book/CADAL02096259/chapter/1lb068t7f6p8f"
+  },
+  "S-Z286": {
+    "name": "《韩诗外传》明活字本 · NCL 00317",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/NCL-00317_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-2": {
+    "name": "NCL 00317 · 活字本题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-00317_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-3": {
+    "name": "《韩诗外传》嘉靖十八年本 · NCL 00319",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/NCL-00319_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-4": {
+    "name": "NCL 00319 · 书目和行款",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-00319_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-5": {
+    "name": "《韩诗外传》武林何氏刊配补本 · NCL 15286",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/NCL-15286-0007_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-6": {
+    "name": "NCL 15286 · 配补本题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-15286-0007_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z286-7": {
+    "name": "《韩诗外传》四部丛刊本第二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0047-韓嬰-韓詩外傳-2-2.djvu"
+  },
+  "S-Z286-8": {
+    "name": "《韩诗外传》卷七 · 四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%83"
+  },
+  "S-Z286-9": {
+    "name": "文渊阁四库全书第89册 · 《诗外传》",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0089冊.djvu"
+  },
+  "S-Z286-10": {
+    "name": "《诗外传》卷七 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E5%A4%96%E5%82%B3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B707"
+  },
+  "S-Z287": {
+    "name": "商务印书馆《韩诗外传》附补逸校注拾遗",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/NLC416-06jh007315-1707_%E9%9F%93%E8%A9%A9%E5%A4%96%E5%82%B3.pdf"
+  },
+  "S-Z287-2": {
+    "name": "CiNii · BA62714622 · 1939年排印本",
+    "url": "https://ci.nii.ac.jp/ncid/BA62714622"
+  },
+  "S-Z287-3": {
+    "name": "国家图书馆 · 光绪五年畿辅丛书本著录",
+    "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=3&item=7ea2c979a4414258a4780b56db03b08bfDE3MTczMQ2.BYXK10AOU1x_DqpJb7XKJGntKwXHnWjoGKzbRMfmWPY_&page=1596&sourceWhereString=&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_"
   }
 }
