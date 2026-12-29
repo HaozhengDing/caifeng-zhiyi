@@ -336,7 +336,7 @@
     "url": "https://zh.wikisource.org/wiki/搜神記/第11卷"
   },
   "S-Z02": {
-    "name": "文库转写",
+    "name": "《搜神记》第十九卷，分卷标点本",
     "url": "https://zh.wikisource.org/zh-hant/搜神記/第19卷"
   },
   "S-Z03": {
@@ -2764,7 +2764,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:NCL-01315_01_史記.pdf"
   },
   "S-Z367": {
-    "name": "《神异经》文渊阁四库全书第一〇四二册",
+    "name": "文渊阁四库全书第一〇四二册 · 神异经、搜神后记等",
     "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_1042冊.djvu"
   },
   "S-Z367-2": {
@@ -3342,5 +3342,385 @@
   "S-Z459": {
     "name": "《搜神记》卷二十 · 四库本转写",
     "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B720"
+  },
+  "S-Z461": {
+    "name": "识典古籍，《搜神记》李信纯条，「義犬，葬」",
+    "url": "https://www.shidianguji.com/zh/mid-page/7352264618577952794"
+  },
+  "S-Z461-2": {
+    "name": "识典古籍，《搜神记》李信纯条，「義犬葬，高」",
+    "url": "https://www.shidianguji.com/zh/mid-page/7475465722488291338"
+  },
+  "S-Z461-3": {
+    "name": "《搜神记》第二十卷，分卷标点本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC20%E5%8D%B7"
+  },
+  "S-Z462": {
+    "name": "日本内阁文库藏《稗海》第五册，国立公文书馆 370-0044",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/NAJDA-370-0044_%E7%A8%97%E6%B5%B7_5.pdf"
+  },
+  "S-Z462-2": {
+    "name": "《稗海》单册题录及来源，国立公文书馆",
+    "url": "https://commons.wikimedia.org/wiki/File:NAJDA-370-0044_稗海_5.pdf"
+  },
+  "S-Z463": {
+    "name": "《搜神记》八卷，会稽商氏刊本，国家图书馆 15278-0004",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/NCL-15278-0004_%E6%90%9C%E7%A5%9E%E8%A8%98.pdf"
+  },
+  "S-Z463-2": {
+    "name": "《搜神记》15278-0004 版本著录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-15278-0004_%E6%90%9C%E7%A5%9E%E8%A8%98.pdf"
+  },
+  "S-Z463-3": {
+    "name": "《搜神记》八卷，国家图书馆 15340-0002",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/NCL-15340-0002_%E6%90%9C%E7%A5%9E%E8%A8%98.pdf"
+  },
+  "S-Z463-4": {
+    "name": "《搜神记》15340-0002 版本著录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-15340-0002_%E6%90%9C%E7%A5%9E%E8%A8%98.pdf"
+  },
+  "S-Z464": {
+    "name": "《广博物志》卷四十七，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/SK2000/chapter/1l96hf3q62alf"
+  },
+  "S-Z465": {
+    "name": "《钦定古今图书集成》禽虫典第一百一十六卷",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E5%8D%9A%E7%89%A9%E5%BD%99%E7%B7%A8/%E7%A6%BD%E8%9F%B2%E5%85%B8/%E7%AC%AC116%E5%8D%B7"
+  },
+  "S-Z466": {
+    "name": "同治《襄阳县志》卷七，文件标卷八，NLC 8398",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/NLC403-312001072823-8398_%E8%A5%84%E9%99%BD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%90%8C%E6%B2%BB13%E5%B9%B4%281874%29_%E5%8D%B7%E5%85%AB.pdf"
+  },
+  "S-Z466-2": {
+    "name": "同治《襄阳县志》同段另排，NLC 106875",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/NLC403-312001072823-106875_%E8%A5%84%E9%99%BD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%90%8C%E6%B2%BB13%E5%B9%B4%281874%29_%E5%8D%B7%E5%85%AB.pdf"
+  },
+  "S-Z466-3": {
+    "name": "同治《襄阳县志》卷七电子本，识典古籍",
+    "url": "https://www.shidianguji.com/book/LG2TZXYXZ/chapter/1ly62gyff98uh"
+  },
+  "S-Z467": {
+    "name": "《襄阳县志》卷六，文件标卷七，NLC 8397",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/NLC403-312001072823-8397_%E8%A5%84%E9%99%BD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%90%8C%E6%B2%BB13%E5%B9%B4%281874%29_%E5%8D%B7%E4%B8%83.pdf"
+  },
+  "S-Z467-2": {
+    "name": "同治《襄阳县志》等扫描文件目录",
+    "url": "https://commons.wikimedia.org/wiki/Category%3A%E8%A5%84%E9%99%BD%E7%B8%A3%E5%BF%97"
+  },
+  "S-Z468": {
+    "name": "《钦定大清一统志》卷二百七十，文渊阁四库第480册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0480冊.djvu"
+  },
+  "S-Z468-2": {
+    "name": "《钦定大清一统志》文渊阁第480册第285图分叶转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0480%E5%86%8A.djvu/285"
+  },
+  "S-Z469": {
+    "name": "《嘉庆重修一统志》襄阳府，四部丛刊续编本第128册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Xubian226-穆彰阿-嘉慶重修一統志-200-128.djvu"
+  },
+  "S-Z469-2": {
+    "name": "《嘉庆重修一统志》卷三百四十五至三百四十七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%98%89%E6%85%B6%E9%87%8D%E4%BF%AE%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%BA%94%E8%87%B3%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B8%83"
+  },
+  "S-Z470": {
+    "name": "郦道元《水经注》卷二十八沔水",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B4%E7%B6%93%E6%B3%A8/28"
+  },
+  "S-Z471": {
+    "name": "《敦煌零拾》上虞罗氏印行本，韩国国立中央图书馆藏",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CNTS-00115843298_%E6%95%A6%E7%85%8C%E9%9B%B6%E6%8B%BE.pdf"
+  },
+  "S-Z471-2": {
+    "name": "《敦煌零拾》CNTS-00115843298 题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACNTS-00115843298_%E6%95%A6%E7%85%8C%E9%9B%B6%E6%8B%BE.pdf"
+  },
+  "S-Z471-3": {
+    "name": "识典古籍，《敦煌零拾》搜神记一卷",
+    "url": "https://www.shidianguji.com/zh/book/SSID105117080/chapter/1mjy5h8haruaj"
+  },
+  "S-Z471-4": {
+    "name": "《搜神记》敦煌变文转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E6%95%A6%E7%85%8C%E8%AE%8A%E6%96%87)"
+  },
+  "S-Z472": {
+    "name": "陈寿《三国志》卷四十七吴主传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747"
+  },
+  "S-Z473": {
+    "name": "《晋书》卷八十一至八十二，四库本 CADAL06058812",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06058812_晉書·卷八十一~卷八十二.djvu"
+  },
+  "S-Z473-2": {
+    "name": "《晋书》卷八十一分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7081"
+  },
+  "S-Z473-3": {
+    "name": "《晋书》卷七成帝纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7007"
+  },
+  "S-Z475": {
+    "name": "《晋书》卷八穆帝、哀帝、海西公纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7008"
+  },
+  "S-Z476": {
+    "name": "《襄阳耆旧记》五卷，页面题襄阳记",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%A5%84%E9%99%BD%E8%A8%98"
+  },
+  "S-Z477": {
+    "name": "《太平御览》卷二百七十五，四部丛刊三编第44册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian277-李昉-太平御覽-136-044.djvu"
+  },
+  "S-Z477-2": {
+    "name": "《太平御览》卷二百七十五四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%BA%8C%E7%99%BE%E4%B8%83%E5%8D%81%E4%BA%94"
+  },
+  "S-Z477-3": {
+    "name": "《太平御览》卷二百七十五四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70275"
+  },
+  "S-Z477-4": {
+    "name": "《太平御览》卷二百七十五分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0275"
+  },
+  "S-Z479": {
+    "name": "From tomb-keeper to tomb-occupant，Journal of the Royal Asiatic Society",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/from-tombkeeper-to-tomboccupant-the-changing-conceptualisation-of-dogs-in-early-china/AFB1D28D42EB7C1E54BD2EC41BEBCF8D"
+  },
+  "S-Z480": {
+    "name": "清徐谦《物犹如此》卷十，1935年本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NLC416-07jh012183-96419_%E7%89%A9%E7%8C%B6%E5%A6%82%E6%AD%A4.pdf"
+  },
+  "S-Z480-2": {
+    "name": "《物犹如此》NLC 96419 版本说明",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANLC416-07jh012183-96419_%E7%89%A9%E7%8C%B6%E5%A6%82%E6%AD%A4.pdf"
+  },
+  "S-Z480-3": {
+    "name": "《物犹如此》标点转写，救难鉴",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%89%A9%E7%8C%B6%E5%A6%82%E6%AD%A4"
+  },
+  "S-Z484": {
+    "name": "《敦煌零拾》1924年著录，CiNii Books BA70949279",
+    "url": "https://ci.nii.ac.jp/ncid/BA70949279"
+  },
+  "S-Z484-2": {
+    "name": "《续修四库全书总目提要》搜神记残本一卷，识典古籍",
+    "url": "https://www.shidianguji.com/zh/mid-page/7714449297999282226"
+  },
+  "S-Z485": {
+    "name": "政治大学中文系《出土文献研究视野与方法》第五辑目录及附件入口",
+    "url": "https://chinese.nccu.edu.tw/PageDoc/Detail?fid=5997&id=3651"
+  },
+  "S-Z485-2": {
+    "name": "政治大学楊明璋研究成果表，检索神變、物件",
+    "url": "https://ctma.nccu.edu.tw/PageStaffing/Detail?fid=12291&id=5481"
+  },
+  "S-Z485-3": {
+    "name": "楊明璋《神變、物件與敦煌本〈搜神記〉》全文旧址，检索存档可读，直连本次404",
+    "url": "https://chinese.nccu.edu.tw/upload/35/doc/3651/%E7%A5%9E%E8%AE%8A%E3%80%81%E7%89%A9%E4%BB%B6%E8%88%87%E6%95%A6%E7%85%8C%E6%9C%AC%E3%80%8A%E6%90%9C%E7%A5%9E%E8%A8%98%E3%80%8B.pdf"
+  },
+  "S-Z486": {
+    "name": "日本国立公文书馆《稗海》第四册，内有《晋搜神记》卷三",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NAJDA-370-0044_%E7%A8%97%E6%B5%B7_4.pdf"
+  },
+  "S-Z486-2": {
+    "name": "《稗海四十八种续集二十二种》第四册，NLC 263885",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NLC892-GBZX0301013558-263885_%E7%A8%97%E6%B5%B7%E5%9B%9B%E5%8D%81%E5%85%AB%E7%A8%AE%E7%BA%8C%E9%9B%86%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%A8%AE_%E7%AC%AC4%E5%86%8A.pdf"
+  },
+  "S-Z487": {
+    "name": "《搜神记》卷十九四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B719"
+  },
+  "S-Z493": {
+    "name": "《太平御览》卷四百九十七四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E4%B9%8B%E5%9B%9B%E7%99%BE%E4%B9%9D%E5%8D%81%E4%B8%83"
+  },
+  "S-Z494": {
+    "name": "《太平御览》卷八百四十五，四部丛刊三编第119册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian352-李昉-太平御覽-136-119.djvu"
+  },
+  "S-Z494-2": {
+    "name": "《太平御览》卷八百四十五分卷本",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0845"
+  },
+  "S-Z494-3": {
+    "name": "《太平御览》一千卷目录十卷第103册，NLC 293978",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/NLC892-GBZX0301014933-293978_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E5%8D%B7_%E7%AC%AC103%E5%86%8A.pdf"
+  },
+  "S-Z495": {
+    "name": "《太平广记》卷二百三十三四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7233"
+  },
+  "S-Z495-2": {
+    "name": "《太平广记》卷二百三十三分卷本",
+    "url": "https://zh.wikisource.org/zh/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98/%E5%8D%B7%E7%AC%AC233"
+  },
+  "S-Z491": {
+    "name": "会稽商氏刊本《博物志》，国家图书馆 15278-0001",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/NCL-15278-0001_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z491-2": {
+    "name": "《博物志》15278-0001 版本说明",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-15278-0001_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z491-3": {
+    "name": "旧抄本《博物志》，国家图书馆 08566",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/NCL-08566_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z491-4": {
+    "name": "《博物志》08566 版本说明",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-08566_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z491-5": {
+    "name": "哈佛燕京图书馆藏《博物志》，唐氏快阁藏书",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Harvard_drs_53926589_%E5%BF%AB%E9%96%A3%E8%97%8F%E6%9B%B8_v.12-_%E5%8D%9A%E7%89%A9%E5%BF%97_-_%E5%8D%81%E5%8D%B7_-_%E5%BC%B5%E8%8F%AF%E6%92%B0_%3B_%E5%91%A8%E6%97%A5%E7%94%A8%E6%B3%A8.pdf"
+  },
+  "S-Z492": {
+    "name": "《蒙求集注》卷下，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%92%99%E6%B1%82%E9%9B%86%E8%A8%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E4%B8%8B"
+  },
+  "S-Z496": {
+    "name": "中华书局《四部备要》子部《博物志》，据士礼居本校刊",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%E5%9B%9B%E9%83%A8%E5%82%99%E8%A6%81_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z496-2": {
+    "name": "《四部备要》博物志题录",
+    "url": "https://commons.wikimedia.org/wiki/File:四部備要_博物志.pdf"
+  },
+  "S-Z497": {
+    "name": "《六臣注文选》卷六，四部丛刊第四册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan1897-蕭統-六臣註文選-30-04.djvu"
+  },
+  "S-Z497-2": {
+    "name": "《六臣注文选》卷六转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%85%AD%E8%87%A3%E8%A8%BB%E6%96%87%E9%81%B8_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%85%AD"
+  },
+  "S-Z498": {
+    "name": "《李太白全集》第十册，卷二十六",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/SSID-12449994_%E6%9D%8E%E5%A4%AA%E7%99%BD%E5%85%A8%E9%9B%86_10.pdf"
+  },
+  "S-Z498-2": {
+    "name": "《李太白全集》卷二十六转写",
+    "url": "https://zh.wikisource.org/wiki/%E6%9D%8E%E5%A4%AA%E7%99%BD%E5%85%A8%E9%9B%86/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD"
+  },
+  "S-Z499": {
+    "name": "《昭明文选》卷六与《文选考异》",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%AD%E6%98%8E%E6%96%87%E9%81%B8/%E5%8D%B76"
+  },
+  "S-Z500": {
+    "name": "《晋书》卷九十二文苑传 · 左思",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7092"
+  },
+  "S-Z501": {
+    "name": "张云《论民间故事“刘伶醉酒”的历史传承》，《石家庄学院学报》2020年第2期",
+    "url": "https://ygx.sxu.edu.cn/db/%E6%9C%9F%E5%88%8A/sjzsfzkxxxb/sjzs2020/2002pdf/200228.pdf"
+  },
+  "S-Z502": {
+    "name": "《六臣注文选》卷三十五，四部丛刊第十八册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan1911-蕭統-六臣註文選-30-18.djvu"
+  },
+  "S-Z502-2": {
+    "name": "《六臣注文选》卷三十五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%85%AD%E8%87%A3%E8%A8%BB%E6%96%87%E9%81%B8_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89%E5%8D%81%E4%BA%94"
+  },
+  "S-Z503": {
+    "name": "《北堂书钞》卷一四八，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8C%97%E5%A0%82%E6%9B%B8%E9%88%94_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7148"
+  },
+  "S-Z504": {
+    "name": "陈耀文《天中记》卷四十四，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%A9%E4%B8%AD%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B744"
+  },
+  "S-Z505": {
+    "name": "《酒概》第三册，NLC 163445",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/NLC892-412000000422-163445_%E9%85%92%E6%A6%82_%E7%AC%AC3%E5%86%8A.pdf"
+  },
+  "S-Z505-2": {
+    "name": "《酒概》卷三，转写",
+    "url": "https://zh.wikisource.org/wiki/%E9%85%92%E6%A7%AA/%E5%8D%B7%E4%B8%89"
+  },
+  "S-Z506": {
+    "name": "《古今笑》第六册，NLC 113058",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NLC892-411999010339-113058_%E5%8F%A4%E4%BB%8A%E7%AC%91_%E7%AC%AC6%E5%86%8A.pdf"
+  },
+  "S-Z506-2": {
+    "name": "《古今谭概》卷三十三转写",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%A4%E4%BB%8A%E8%AD%9A%E6%A7%A9/33"
+  },
+  "S-Z507": {
+    "name": "方以智《通雅》卷三十九至四十，国立公文书馆藏",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/NAJDA-307-0169_%E9%80%9A%E9%9B%85_%E5%B7%BB39-40.pdf"
+  },
+  "S-Z507-2": {
+    "name": "方以智《通雅》第十二册，NLC 150854",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/NLC892-411999031706-150854_%E9%80%9A%E9%9B%85_%E7%AC%AC12%E5%86%8A.pdf"
+  },
+  "S-Z508": {
+    "name": "《夜航船》卷四考古部",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%9C%E8%88%AA%E8%88%B9/%E5%8D%B704"
+  },
+  "S-Z509": {
+    "name": "《晋书》卷四十九刘伶等",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7049"
+  },
+  "S-Z510": {
+    "name": "《世说新语》任诞第二十三",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E4%BB%BB%E8%AA%95"
+  },
+  "S-Z505-3": {
+    "name": "沈沈《酒概》明刻本，第三册题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000000422-163445_酒概_第3冊.pdf"
+  },
+  "S-Z506-3": {
+    "name": "冯梦龙《古今笑》墨憨斋本，第六册题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999010339-113058_古今笑_第6冊.pdf"
+  },
+  "S-Z511": {
+    "name": "东京大学藏万历二十八年序刊本《北堂书钞》卷一四八",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/IOC.UTokyo-006266_%E5%8C%97%E5%A0%82%E6%9B%B8%E9%88%94%E4%B8%80%E7%99%BE%E5%85%AD%E5%8D%81%E5%8D%B7%E8%90%AC%E6%9B%86%E4%BA%8C%E5%8D%81%E5%85%AB%E5%B9%B4%E5%BA%8F%E5%88%8A%E6%9C%AC_%E5%8D%B7%E4%B8%80%E7%99%BE%E5%9B%9B%E5%8D%81%E5%85%AB.pdf"
+  },
+  "S-Z511-2": {
+    "name": "温州图书馆藏《北堂书钞》第十五册，WZLib 524033",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/WZLib-DB-524033_%E5%8C%97%E5%A0%82%E6%9B%B8%E9%88%94%E4%B8%80%E7%99%BE%E5%85%AD%E5%8D%81%E5%8D%B7%EF%BC%88%E7%AC%AC%E5%8D%81%E4%BA%94%E5%86%8A%E5%8D%B7%E4%B8%80%E7%99%BE%E5%9B%9B%E5%8D%81%E4%BA%8C%E8%87%B3%E4%B8%80%E7%99%BE%E4%BA%94%E5%8D%81%EF%BC%89.pdf"
+  },
+  "S-Z511-3": {
+    "name": "《北堂书钞》刊本概况，教育百科",
+    "url": "https://pedia.cloud.edu.tw/Entry/Detail/?search=%E9%88%94&title=%EF%BC%BB%E5%8C%97%E5%A0%82%E6%9B%B8%E9%88%94%EF%BC%BD"
+  },
+  "S-Z513": {
+    "name": "光绪十四年南海孔氏《北堂书钞》校注本第十八册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/NCPSSD-70064357_%E5%8C%97%E5%A0%82%E6%9B%B8%E9%88%94%E4%B8%80%E7%99%BE%E5%85%AD%E5%8D%81%E5%8D%B7%E9%A6%96%E4%B8%80%E5%8D%B7_%E7%AC%AC%E5%8D%81%E5%85%AB%E5%86%8C.pdf"
+  },
+  "S-Z513-2": {
+    "name": "孔广陶本第十八册版本著录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCPSSD-70064357_北堂書鈔一百六十卷首一卷_第十八册.pdf"
+  },
+  "S-Z517": {
+    "name": "《异苑》卷十转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%95%B0%E8%8B%91/%E5%8D%B710"
+  },
+  "S-Z518": {
+    "name": "《三国志》卷二十七，徐邈传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B727"
+  },
+  "S-Z519": {
+    "name": "《三国志》卷二十四，高柔传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B724"
+  },
+  "S-Z522": {
+    "name": "《三国志》卷十一，管宁传及裴注",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B711"
+  },
+  "S-Z524": {
+    "name": "《世说新语》惑溺第三十五",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E6%83%91%E6%BA%BA"
+  },
+  "S-Z525": {
+    "name": "《晋书》卷四十，贾充、郭槐",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7040"
+  },
+  "S-Z527": {
+    "name": "《世说新语》贤媛第十九",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E8%B3%A2%E5%AA%9B"
   }
 }
