@@ -135,7 +135,7 @@ dimensions = {
     'group': ('分部总目', '文本部分另有主观试读分。复核问题单列，不计入资料总数。'),
     'confidence': ('可信度', '由高到低。5 分可以只说明文本经过核对。复核问题另列。')
 }
-era_order = '先秦 六朝 东晋 唐 宋代辑本 北宋 南宋 元 元末明初 明 清 19世纪 现代 当代 译本'.split()
+era_order = '先秦 先秦两汉 西汉 东汉 六朝 西晋 东晋 唐 宋代辑本 北宋 南宋 元 元末明初 明 清 19世纪 现代 当代 译本'.split()
 intro = heading('目录') + '\n'.join(f'- [{n}]({key}.md)　{desc}' for key, (n, desc) in dimensions.items())
 intro += '\n- [阅读分项](reading.md)　按奇幻、认知、人情和声画的任一维度查找文本。'
 intro += '\n- [出处反查](sources.md)　同一网页或书影指向哪些记录？'

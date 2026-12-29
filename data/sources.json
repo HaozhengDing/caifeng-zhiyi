@@ -758,5 +758,133 @@
   "S-Z26": {
     "name": "《太平广记》卷三六一电子本",
     "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98/%E5%8D%B7%E7%AC%AC361"
+  },
+  "S-Z29": {
+    "name": "《山海经》宋淳熙七年池阳本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NLC_%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%8D%81%E5%85%AB%E5%8D%B7_%E5%AE%8B%E6%B7%B3%E7%86%99%E4%B8%83%E5%B9%B4%E6%B1%A0%E9%99%BD%E9%83%A1%E9%BD%8B%E5%88%8A%E6%9C%AC.pdf"
+  },
+  "S-Z29-2": {
+    "name": "池阳郡斋本题录 · 十八卷",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANLC_%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%8D%81%E5%85%AB%E5%8D%B7_%E5%AE%8B%E6%B7%B3%E7%86%99%E4%B8%83%E5%B9%B4%E6%B1%A0%E9%99%BD%E9%83%A1%E9%BD%8B%E5%88%8A%E6%9C%AC.pdf"
+  },
+  "S-Z29-3": {
+    "name": "汉籍リポジトリ · KR5d0054 第二卷",
+    "url": "https://github.com/kanripo/KR5d0054/blob/0879034932dfa109b378c3d89338e5d942379843/KR5d0054_002.txt"
+  },
+  "S-Z31": {
+    "name": "汉籍リポジトリ · KR5d0054 第六卷",
+    "url": "https://github.com/kanripo/KR5d0054/blob/0879034932dfa109b378c3d89338e5d942379843/KR5d0054_006.txt"
+  },
+  "S-Z31-2": {
+    "name": "《海外南经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%A4%96%E5%8D%97%E7%B6%93"
+  },
+  "S-Z32": {
+    "name": "班固《汉书》卷三十",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030"
+  },
+  "S-Z33": {
+    "name": "汲古阁本《尔雅注疏》释地",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/IOC.UTokyo-002117_%E7%88%BE%E9%9B%85%E8%A8%BB%E7%96%8F%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%8D%B7%E5%85%AD.pdf"
+  },
+  "S-Z33-2": {
+    "name": "东大东文研 · A497200",
+    "url": "https://commons.wikimedia.org/wiki/File:IOC.UTokyo-002117_爾雅註疏十一卷_卷六.pdf"
+  },
+  "S-Z33-3": {
+    "name": "阮刻《尔雅注疏》卷七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%88%BE%E9%9B%85%E6%B3%A8%E7%96%8F_%28%E9%98%AE%E5%85%83%E6%A0%A1%E5%88%BB%E6%9C%AC%29/%E5%8D%B7%E4%B8%83"
+  },
+  "S-Z34": {
+    "name": "四部丛刊本《尔雅疏》卷七",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%88%BE%E9%9B%85%E7%96%8F_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E4%B8%83"
+  },
+  "S-Z36": {
+    "name": "《吕氏春秋》高诱注 · 四部丛刊本卷十五",
+    "url": "https://zh.wikisource.org/zh-hant/呂氏春秋_(四部叢刊本)/卷第十五"
+  },
+  "S-Z39": {
+    "name": "《史记》卷二十八点校电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B0%81%E7%A6%85%E4%B9%A6"
+  },
+  "S-Z39-2": {
+    "name": "《管子》封禅第五十",
+    "url": "https://zh.wikisource.org/wiki/%E7%AE%A1%E5%AD%90/%E7%AC%AC50%E7%AF%87%E5%B0%81%E7%A6%AA"
+  },
+  "S-Z40": {
+    "name": "四库本《史记》卷二十八转写",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7028"
+  },
+  "S-Z41": {
+    "name": "《博物志》贺志同本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/NCL-08563_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z41-2": {
+    "name": "NCL 08563 · 弘治十八年",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-08563_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z41-3": {
+    "name": "《博物志》何允中本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/NCL-08565_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z41-4": {
+    "name": "NCL 08565 · 明末汉魏丛书本",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-08565_%E5%8D%9A%E7%89%A9%E5%BF%97.pdf"
+  },
+  "S-Z41-5": {
+    "name": "四库本《博物志》卷三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8D%9A%E7%89%A9%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703"
+  },
+  "S-Z41-6": {
+    "name": "《博物志》卷之三电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8D%9A%E7%89%A9%E5%BF%97/%E5%8D%B7%E4%B9%8B%E4%B8%89"
+  },
+  "S-Z43": {
+    "name": "四库本《博物志》提要",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8D%9A%E7%89%A9%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29"
+  },
+  "S-Z44": {
+    "name": "明抄《太平御览》第九十三册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/NLC892-CBM1490-372324_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC93%E5%86%8A.pdf"
+  },
+  "S-Z44-2": {
+    "name": "《太平御览》卷九百二十七电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0927"
+  },
+  "S-Z44-3": {
+    "name": "四库本《太平御览》卷九百二十七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B70927"
+  },
+  "S-Z47": {
+    "name": "阮刻《尔雅注疏》提要",
+    "url": "https://zh.wikisource.org/zh/%E7%88%BE%E9%9B%85%E6%B3%A8%E7%96%8F_%28%E9%98%AE%E5%85%83%E6%A0%A1%E5%88%BB%E6%9C%AC%29/%E6%8F%90%E8%A6%81"
+  },
+  "S-Z36-2": {
+    "name": "四部丛刊本 · 第三册第79图",
+    "url": "https://zh.wikisource.org/zh-hans/Page%3ASibu_Congkan0422-%E9%AB%98%E8%AA%98-%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B-5-3.djvu/79"
+  },
+  "S-Z36-3": {
+    "name": "识典古籍 · 《不广》",
+    "url": "https://www.shidianguji.com/book/SK1765/chapter/1jurlxu1sjhnf"
+  },
+  "S-Z48": {
+    "name": "《吕氏春秋》元刊明修本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/NCL-06944_%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B.pdf"
+  },
+  "S-Z48-2": {
+    "name": "NCL 06944 · 刘贞刊本题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-06944_%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B.pdf"
+  },
+  "S-Z48-3": {
+    "name": "识典古籍 · 《吕氏春秋新校正》卷十五",
+    "url": "https://www.shidianguji.com/book/NGJ892411999030074161951/chapter/1lqdpyznteiwe"
+  },
+  "S-Z48-4": {
+    "name": "四部丛刊本 · 第三册第83图",
+    "url": "https://zh.wikisource.org/zh-hant/Page:Sibu_Congkan0422-高誘-呂氏春秋-5-3.djvu/83"
+  },
+  "S-Z49": {
+    "name": "四部丛刊本 · 第三册第78图",
+    "url": "https://zh.wikisource.org/zh-hant/Page:Sibu_Congkan0422-高誘-呂氏春秋-5-3.djvu/78"
   }
 }

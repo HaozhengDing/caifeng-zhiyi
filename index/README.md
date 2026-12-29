@@ -28,3 +28,5 @@
 - [一年里，谁正忙着做什么](../topics/north-year.md)
 - [席上、席下和另一张床](../topics/two-beds.md)
 - [篇末的“五行记”可以补几个字](../topics/five-books.md)
+- [同样要合在一起，怎样才走得动](../topics/paired.md)
+- [比翼鸟来了，等的是洪水还是吉兆](../topics/paired-birds.md)
