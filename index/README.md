@@ -36,3 +36,6 @@
 - [“录”是书名的一部分，也可能是一件工作](../topics/lost-scrolls.md)
 - [鸟还没到，还是已经来了](../topics/chicken.md)
 - [桃木人漂走以后](../topics/peach.md)
+- [如愿坐哪一条船回家](../topics/wish.md)
+- [如愿不见了，年头该留下什么](../topics/broom.md)
+- [过了洞庭，谁把信带上岸](../topics/letter.md)
