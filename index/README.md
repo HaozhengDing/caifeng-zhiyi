@@ -26,3 +26,5 @@
 - [摇车挂在梁上，屋里有谁](../topics/cradle.md)
 - [来客坐南，为什么西炕叫客](../topics/kang.md)
 - [一年里，谁正忙着做什么](../topics/north-year.md)
+- [席上、席下和另一张床](../topics/two-beds.md)
+- [篇末的“五行记”可以补几个字](../topics/five-books.md)
