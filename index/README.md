@@ -33,3 +33,6 @@
 - [白天看是鸟，到了夜里呢](../topics/night-bird.md)
 - [犬封国、狗封氏和三种数目](../topics/dog-country.md)
 - [家里出了事，谁肯信，谁来帮忙](../topics/home-dog.md)
+- [“录”是书名的一部分，也可能是一件工作](../topics/lost-scrolls.md)
+- [鸟还没到，还是已经来了](../topics/chicken.md)
+- [桃木人漂走以后](../topics/peach.md)
