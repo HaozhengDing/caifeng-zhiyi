@@ -2614,5 +2614,425 @@
   "S-Z341-2": {
     "name": "《南华真经》卷七 · 四部本转写",
     "url": "https://zh.wikisource.org/zh-hant/%E5%8D%97%E8%8F%AF%E7%9C%9E%E7%B6%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%83"
+  },
+  "S-Z343": {
+    "name": "《春秋左传正义》卷四十四",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9/%E5%8D%B744"
+  },
+  "S-Z343-2": {
+    "name": "《春秋左传注疏》卷四十四 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%B3%A8%E7%96%8F_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B744"
+  },
+  "S-Z346": {
+    "name": "《国语》四部丛刊本第三册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0253-韋昭-國語-4-3.djvu"
+  },
+  "S-Z346-2": {
+    "name": "《国语》卷十四 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%9C%8B%E8%AA%9E_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%9B%9B"
+  },
+  "S-Z346-3": {
+    "name": "《国语》卷十四 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%9C%8B%E8%AA%9E_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B714"
+  },
+  "S-Z346-4": {
+    "name": "《国语》卷十四晋语八",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%9C%8B%E8%AA%9E/%E5%8D%B714"
+  },
+  "S-Z348": {
+    "name": "《太平御览》四部丛刊三编第一二六册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian359-李昉-太平御覽-136-126.djvu"
+  },
+  "S-Z348-2": {
+    "name": "《太平御览》卷九〇八 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%B9%9D%E7%99%BE%E5%85%AB"
+  },
+  "S-Z348-4": {
+    "name": "《太平御览》卷九〇八 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70908"
+  },
+  "S-Z349": {
+    "name": "《路史》文渊阁四库全书第三八三册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0383冊.djvu"
+  },
+  "S-Z349-2": {
+    "name": "《路史》卷十一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B7%AF%E5%8F%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B711"
+  },
+  "S-Z349-3": {
+    "name": "《汲冢琐语》辑文电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B1%B2%E5%86%A2%E7%91%A3%E8%AA%9E"
+  },
+  "S-Z350": {
+    "name": "《路史》卷四十六 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B7%AF%E5%8F%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B746"
+  },
+  "S-Z351": {
+    "name": "柳宗元《非国语》下黄熊 · 四部丛刊本别集下",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A2%9E%E5%BB%A3%E8%A8%BB%E9%87%8B%E9%9F%B3%E8%BE%AF%E5%94%90%E6%9F%B3%E5%85%88%E7%94%9F%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%88%A5%E9%9B%86%E4%B8%8B"
+  },
+  "S-Z351-2": {
+    "name": "《新刊诂训唐柳先生文集》卷四十五",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%96%B0%E5%88%8A%E8%A9%81%E8%A8%93%E5%94%90%E6%9F%B3%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86/%E5%8D%B745"
+  },
+  "S-Z352": {
+    "name": "程晏《祀黄熊评》",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%A5%80%E9%BB%83%E7%86%8A%E8%A9%95"
+  },
+  "S-Z352-2": {
+    "name": "《全唐文》卷八二一",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%85%A8%E5%94%90%E6%96%87/%E5%8D%B70821"
+  },
+  "S-Z353": {
+    "name": "《春秋左传正义》卷四十一",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9/%E5%8D%B741"
+  },
+  "S-Z353-2": {
+    "name": "《春秋左传注疏》卷四十一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%B3%A8%E7%96%8F_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B741"
+  },
+  "S-Z357": {
+    "name": "《尔雅》释鱼",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%88%BE%E9%9B%85/%E9%87%8B%E9%AD%9A"
+  },
+  "S-Z358": {
+    "name": "《山海经》卷五 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%BA%94"
+  },
+  "S-Z358-2": {
+    "name": "《山海经》中山经",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E4%B8%AD%E5%B1%B1%E7%B6%93"
+  },
+  "S-Z358-3": {
+    "name": "《山海经广注》卷五 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%BB%A3%E6%B3%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
+  },
+  "S-Z361": {
+    "name": "《山海经》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0465-郭璞-山海經-2-1.djvu"
+  },
+  "S-Z361-2": {
+    "name": "《山海经》卷一 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%80"
+  },
+  "S-Z361-3": {
+    "name": "《山海经》南山经",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8D%97%E5%B1%B1%E7%B6%93"
+  },
+  "S-Z361-4": {
+    "name": "《山海经广注》卷一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%BB%A3%E6%B3%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+  },
+  "S-Z362": {
+    "name": "《水经注》文渊阁四库全书第五七三册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0573冊.djvu"
+  },
+  "S-Z362-2": {
+    "name": "《水经注》卷四十 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B4%E7%B6%93%E6%B3%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B740"
+  },
+  "S-Z363": {
+    "name": "《史记》文渊阁四库全书第二四三册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0243冊.djvu"
+  },
+  "S-Z363-2": {
+    "name": "《史记》卷一 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7001"
+  },
+  "S-Z364": {
+    "name": "《史记》卷二 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7002"
+  },
+  "S-Z364-2": {
+    "name": "《史记》卷二夏本纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7002"
+  },
+  "S-Z364-3": {
+    "name": "《史记三家注》卷二转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB/%E5%8D%B7002"
+  },
+  "S-Z366": {
+    "name": "钟宗宪《“图腾”理论的运用与神话诠释》",
+    "url": "https://rc019.ndhu.edu.tw/var/file/56/1056/img/2548/892536052.pdf"
+  },
+  "S-Z363-3": {
+    "name": "明万历二十四年南监本《史记》第一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/NCL-01315_01_%E5%8F%B2%E8%A8%98.pdf"
+  },
+  "S-Z363-4": {
+    "name": "南监本《史记》第一册题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-01315_01_史記.pdf"
+  },
+  "S-Z367": {
+    "name": "《神异经》文渊阁四库全书第一〇四二册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_1042冊.djvu"
+  },
+  "S-Z367-2": {
+    "name": "《神异经》提要及正文 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%A5%9E%E7%95%B0%E7%B6%93_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"
+  },
+  "S-Z367-3": {
+    "name": "《神异经》分方位电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%A5%9E%E7%95%B0%E7%B6%93"
+  },
+  "S-Z369": {
+    "name": "姚宽《西溪丛语》明抄本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NCL-07100_%E8%A5%BF%E6%BA%AA%E5%8F%A2%E8%AA%9E.pdf"
+  },
+  "S-Z369-2": {
+    "name": "《西溪丛语》明抄本题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-07100_西溪叢語.pdf"
+  },
+  "S-Z369-3": {
+    "name": "《西溪丛语》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%A5%BF%E6%BA%AA%E5%8F%A2%E8%AA%9E"
+  },
+  "S-Z369-4": {
+    "name": "《陶渊明集》卷四",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86/%E5%8D%B7%E5%9B%9B"
+  },
+  "S-Z370": {
+    "name": "明陈仁锡《四书备考》孟子第四册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/NAJDA-277-0102_%E5%9B%9B%E6%9B%B8%E5%82%99%E8%80%83_%E5%B7%BB25-26%E5%AD%9F%E5%AD%904.pdf"
+  },
+  "S-Z370-2": {
+    "name": "日本国立公文书馆藏陈仁锡本题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NAJDA-277-0102_四書備考_巻25-26孟子4.pdf"
+  },
+  "S-Z370-3": {
+    "name": "《孟子》万章上",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A"
+  },
+  "S-Z371": {
+    "name": "《述异记》文渊阁四库全书第一〇四七册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_1047冊.djvu"
+  },
+  "S-Z374": {
+    "name": "《吕氏春秋》四部丛刊本第四册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0423-高誘-呂氏春秋-5-4.djvu"
+  },
+  "S-Z374-2": {
+    "name": "《吕氏春秋》卷二十 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%BA%8C%E5%8D%81"
+  },
+  "S-Z374-3": {
+    "name": "《吕氏春秋》卷二十恃君览",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E4%BA%8C%E5%8D%81"
+  },
+  "S-Z376": {
+    "name": "《淮南子》卷十九 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%B9%9D"
+  },
+  "S-Z376-2": {
+    "name": "《淮南鸿烈解》卷十九 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B719"
+  },
+  "S-Z376-3": {
+    "name": "《淮南子》脩务训",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90/%E8%84%A9%E5%8B%99%E8%A8%93"
+  },
+  "S-Z377": {
+    "name": "《论衡》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0433-王充-論衡-8-1.djvu"
+  },
+  "S-Z377-2": {
+    "name": "《论衡》卷三 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z377-3": {
+    "name": "《论衡》奇怪篇第十五",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%A1%A1/15"
+  },
+  "S-Z379": {
+    "name": "《前汉书》文渊阁四库全书第二四九册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0249冊.djvu"
+  },
+  "S-Z379-2": {
+    "name": "《汉书》武帝纪分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8/%E5%8D%B7006"
+  },
+  "S-Z379-3": {
+    "name": "《汉书颜师古注》卷六",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8%E9%A1%8F%E5%B8%AB%E5%8F%A4%E8%A8%BB/%E5%8D%B7006"
+  },
+  "S-Z379-4": {
+    "name": "《汉书补注》卷六",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8%E8%A3%9C%E6%B3%A8/%E5%8D%B7%E5%85%AD"
+  },
+  "S-Z380": {
+    "name": "《绎史》文渊阁四库全书第三六五册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0365冊.djvu"
+  },
+  "S-Z380-2": {
+    "name": "《绎史》卷十二 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%B9%B9%E5%8F%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7012"
+  },
+  "S-Z380-3": {
+    "name": "《随巢子》佚文",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9A%A8%E5%B7%A2%E5%AD%90"
+  },
+  "S-Z383": {
+    "name": "《浣水续谈》明万历间刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NCL-08428_%E6%B5%A3%E6%B0%B4%E7%BA%8C%E8%AB%87.pdf"
+  },
+  "S-Z383-2": {
+    "name": "朱孟震《浣水续谈》题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-08428_浣水續談.pdf"
+  },
+  "S-Z384": {
+    "name": "明嘉靖七年郴州家塾本《余冬序录》第十三册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/NLC892-411999027579-157788_%E9%A4%98%E5%86%AC%E5%BA%8F%E9%8C%84_%E7%AC%AC13%E5%86%8A.pdf"
+  },
+  "S-Z384-2": {
+    "name": "何孟春《余冬序录》第十三册题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999027579-157788_餘冬序錄_第13冊.pdf"
+  },
+  "S-Z385": {
+    "name": "傅东华选注《陶渊明诗》初版",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/NCL-001712807_%E9%99%B6%E6%B7%B5%E6%98%8E%E8%A9%A9.pdf"
+  },
+  "S-Z385-2": {
+    "name": "1931年初版《陶渊明诗》题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-001712807_陶淵明詩.pdf"
+  },
+  "S-Z386": {
+    "name": "民国二十三年《陶靖节集》",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NLC416-05jh000705-16094_%E9%99%B6%E9%9D%96%E7%AF%80%E9%9B%86.pdf"
+  },
+  "S-Z386-2": {
+    "name": "国图藏《陶靖节集》题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC416-05jh000705-16094_陶靖節集.pdf"
+  },
+  "S-Z387": {
+    "name": "《吕氏春秋》四部丛刊本第三册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0422-高誘-呂氏春秋-5-3.djvu"
+  },
+  "S-Z387-2": {
+    "name": "《吕氏春秋》卷十六 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD"
+  },
+  "S-Z387-3": {
+    "name": "《吕氏春秋》卷十六先识览",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E5%85%AD"
+  },
+  "S-Z389": {
+    "name": "《韩非子》四部丛刊本第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0350-韓非-韓非子-3-1.djvu"
+  },
+  "S-Z389-2": {
+    "name": "《韩非子》卷三 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E9%9D%9E%E5%AD%90_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z389-3": {
+    "name": "《韩非子》卷三十过",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E9%9D%9E%E5%AD%90/03"
+  },
+  "S-Z390": {
+    "name": "《韩非子》卷十五难一",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E9%9D%9E%E5%AD%90/15"
+  },
+  "S-Z391": {
+    "name": "《史记》卷三十二 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7032"
+  },
+  "S-Z391-2": {
+    "name": "《史记三家注》卷三十二转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB/%E5%8D%B7032"
+  },
+  "S-Z391-3": {
+    "name": "《史记》卷三十二齐太公世家",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7032"
+  },
+  "S-Z390-2": {
+    "name": "《韩非子》四部丛刊本第三册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0352-韓非-韓非子-3-3.djvu"
+  },
+  "S-Z390-3": {
+    "name": "《韩非子》卷十五 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E9%9D%9E%E5%AD%90_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%BA%94"
+  },
+  "S-Z390-4": {
+    "name": "《韩非子》卷十五 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9F%93%E9%9D%9E%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B715"
+  },
+  "S-Z391-4": {
+    "name": "《史记正义》单行本卷三十二 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E6%AD%A3%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7032"
+  },
+  "S-Z391-5": {
+    "name": "《史记正义》文渊阁四库全书第二四七册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0247冊.djvu"
+  },
+  "S-Z393": {
+    "name": "《春秋左传正义》卷十三",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9/%E5%8D%B713"
+  },
+  "S-Z393-2": {
+    "name": "《春秋左传注疏》文渊阁四库全书第一四三册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0143冊.djvu"
+  },
+  "S-Z394": {
+    "name": "《管子》四部丛刊本第二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0345-房玄齡-管子-4-2.djvu"
+  },
+  "S-Z394-2": {
+    "name": "《管子》卷十 · 四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%AE%A1%E5%AD%90_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%8D%81"
+  },
+  "S-Z394-3": {
+    "name": "《管子》卷十 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%AE%A1%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710"
+  },
+  "S-Z395": {
+    "name": "《春秋公羊传》僖公",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E5%83%96%E5%85%AC"
+  },
+  "S-Z395-2": {
+    "name": "《春秋穀梁传》僖公",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E5%83%96%E5%85%AC"
+  },
+  "S-Z397": {
+    "name": "《前汉书》卷六十五 · 四库本转写",
+    "url": "https://zh.wikisource.org/wiki/%E5%89%8D%E6%BC%A2%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E5%85%AD%E5%8D%81%E4%BA%94"
+  },
+  "S-Z397-2": {
+    "name": "《前汉书》文渊阁四库全书第二五〇册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0250冊.djvu"
+  },
+  "S-Z397-3": {
+    "name": "王先谦《汉书补注》第三十三册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/NLC511-023031404018076-26823_%E6%BC%A2%E6%9B%B8%E8%A3%9C%E8%A8%BB_%E4%B8%89%E5%8D%81%E4%B8%89.pdf"
+  },
+  "S-Z397-4": {
+    "name": "民国二十六年《汉书补注》第三十三册题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC511-023031404018076-26823_漢書補註_三十三.pdf"
+  },
+  "S-Z397-5": {
+    "name": "《汉书》东方朔传 · 颜师古注",
+    "url": "https://skqs.dazhishi.com/show_qpywaaglyv.html"
+  },
+  "S-Z398": {
+    "name": "《史记》朝鲜前期铜活字本第十三册",
+    "url": "https://iiif.lib.keio.ac.jp/KAN/110X-557-34-13/pdf/110X-557-34-13.pdf"
+  },
+  "S-Z398-2": {
+    "name": "庆应义塾大学藏《史记》第十三册题录",
+    "url": "https://dcollections.lib.keio.ac.jp/ja/kanseki/110x-557-34-13"
+  },
+  "S-Z399": {
+    "name": "朱孟震《玉笥诗谈》附续篇",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/NLC416-06jh008696-19692_%E7%8E%89%E7%AC%A5%E8%A9%A9%E8%AB%87.pdf"
+  },
+  "S-Z399-2": {
+    "name": "1936年《玉笥诗谈》题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NLC416-06jh008696-19692_玉笥詩談.pdf"
+  },
+  "S-Z400": {
+    "name": "《汉书》卷六十五东方朔传",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%BC%A2%E6%9B%B8/%E5%8D%B7065"
+  },
+  "S-Z400-2": {
+    "name": "识典古籍 · 东方朔传第三十五",
+    "url": "https://www.shidianguji.com/zh/book/SK0704/chapter/1l9i9ace5j5m3"
   }
 }
