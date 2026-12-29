@@ -79,7 +79,8 @@ def ref(k):
 def link(s):
     sid, mark, page = s.partition('#')
     src = sources[sid]
-    return f"[{sid} · {src['name']}]({src['url']}{mark}{page})"
+    suffix = f" · PDF {page[5:]}" if re.fullmatch(r"page=[0-9]+", page) else ""
+    return f"[{sid} · {src['name']}{suffix}]({src['url']}{mark}{page})"
 
 
 def row(values):
@@ -176,7 +177,7 @@ for n in scores:
 save('index/reading.md', text)
 text = heading('出处反查') + '同一文献的多个载体可各有入口。一项入口只登记一次。页码在记录卡中。\n\n'
 text += table(['来源入口', '站点', '记录'], ([link(k), urlsplit(s['url']).hostname,
-    '　'.join(ref(c) for c in used[k])] for k, s in sources.items()))
+    '　'.join(ref(c) for c in dict.fromkeys(used[k]))] for k, s in sources.items()))
 save('index/sources.md', text)
 
 
@@ -195,6 +196,8 @@ def main():
     for folder in ['index', 'cards']:
         for p in (ROOT / folder).glob('*.md'):
             require(p.relative_to(ROOT).as_posix() in OUT, 'orphan page ' + str(p))
+    # Resolve each relative path once per parent directory in this run.
+    checked_links = set()
     for p in [ROOT / 'README.md', *(p for d in ['index', 'cards', 'docs', 'topics'] for p in (ROOT/d).glob('*.md'))]:
         content = p.read_text(encoding='utf-8')
         for dest in re.findall(r'\]\(([^)]+)\)', content):
@@ -203,8 +206,12 @@ def main():
             if dest.startswith('#'):
                 require(f'id="{dest[1:]}"' in content, (p, dest))
                 continue
+            key = (p.parent, dest)
+            if key in checked_links:
+                continue
             target = (p.parent / dest).resolve()
             require(target.is_relative_to(ROOT) and target.is_file(), (p, dest))
+            checked_links.add(key)
     count = sum(r['group'] == '复核' for r in cards.values())
     print(f'{len(cards)-count} records, {count} checks, {len(sources)} URLs, {len(OUT)} generated pages')
 
