@@ -23,3 +23,6 @@
 - [正月十四，谁在马来之前开灶](../topics/parade.md)
 - [散场以后，盘子去了哪里](../topics/pavilion.md)
 - [太谷县志为什么不愿搜奇](../topics/taigu.md)
+- [摇车挂在梁上，屋里有谁](../topics/cradle.md)
+- [来客坐南，为什么西炕叫客](../topics/kang.md)
+- [一年里，谁正忙着做什么](../topics/north-year.md)
