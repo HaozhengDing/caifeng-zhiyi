@@ -30,3 +30,6 @@
 - [篇末的“五行记”可以补几个字](../topics/five-books.md)
 - [同样要合在一起，怎样才走得动](../topics/paired.md)
 - [比翼鸟来了，等的是洪水还是吉兆](../topics/paired-birds.md)
+- [白天看是鸟，到了夜里呢](../topics/night-bird.md)
+- [犬封国、狗封氏和三种数目](../topics/dog-country.md)
+- [家里出了事，谁肯信，谁来帮忙](../topics/home-dog.md)

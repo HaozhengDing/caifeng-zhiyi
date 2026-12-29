@@ -79,7 +79,14 @@ def ref(k):
 def link(s):
     sid, mark, page = s.partition('#')
     src = sources[sid]
-    suffix = f" · PDF {page[5:]}" if re.fullmatch(r"page=[0-9]+", page) else ""
+    suffix = ""
+    if re.fullmatch(r"page=[0-9]+", page):
+        uri = urlsplit(src['url'])
+        if uri.hostname == 'commons.wikimedia.org' and uri.path.lower().endswith('.djvu'):
+            mark = '&' if uri.query else '?'
+            suffix = f" · DjVu {page[5:]}"
+        else:
+            suffix = f" · PDF {page[5:]}"
     return f"[{sid} · {src['name']}{suffix}]({src['url']}{mark}{page})"
 
 
