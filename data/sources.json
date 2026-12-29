@@ -1398,5 +1398,265 @@
   "S-Z125-2": {
     "name": "《江西考古录》光绪十七年本题录",
     "url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%9F%E8%A5%BF%E8%80%83%E5%8F%A4%E9%8C%84_-_%E5%85%89%E7%B7%92%E5%8D%81%E4%B8%83%E5%B9%B4_%281891%29.pdf"
+  },
+  "S-Z143": {
+    "name": "汉籍リポジトリ · 山海经卷八",
+    "url": "https://github.com/kanripo/KR5d0054/blob/0879034932dfa109b378c3d89338e5d942379843/KR5d0054_008.txt"
+  },
+  "S-Z143-2": {
+    "name": "四部丛刊本《山海经》卷八",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%85%AB"
+  },
+  "S-Z143-3": {
+    "name": "《海外北经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%A4%96%E5%8C%97%E7%B6%93"
+  },
+  "S-Z145": {
+    "name": "汉籍リポジトリ · 山海经卷十七",
+    "url": "https://github.com/kanripo/KR5d0054/blob/0879034932dfa109b378c3d89338e5d942379843/KR5d0054_017.txt"
+  },
+  "S-Z145-2": {
+    "name": "《大荒北经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E5%8C%97%E7%B6%93"
+  },
+  "S-Z145-3": {
+    "name": "吴任臣《山海经广注》卷十七",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%BB%A3%E6%B3%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B717"
+  },
+  "S-Z147": {
+    "name": "谢秀卉《山海经郭璞注研究》论文资料",
+    "url": "https://ah.lib.nccu.edu.tw/item?item_id=38496"
+  },
+  "S-Z147-2": {
+    "name": "政大机构典藏 · 谢秀卉论文分章 15100308",
+    "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/37168/8/15100308.pdf"
+  },
+  "S-Z148": {
+    "name": "《淮南鸿烈解》明万历间刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/NCL-06973_%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3.pdf"
+  },
+  "S-Z148-2": {
+    "name": "国图所藏《淮南鸿烈解》NCL-06973 题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-06973_%E6%B7%AE%E5%8D%97%E9%B4%BB%E7%83%88%E8%A7%A3.pdf"
+  },
+  "S-Z148-3": {
+    "name": "《淮南子》地形篇电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%A2%9C%E5%BD%A2%E8%A8%93"
+  },
+  "S-Z149": {
+    "name": "《冲虚至德真经》顾春刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NCL-09073_%E6%B2%96%E8%99%9B%E8%87%B3%E5%BE%B7%E7%9C%9F%E7%B6%93.pdf"
+  },
+  "S-Z149-2": {
+    "name": "嘉靖九年世德堂本题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-09073_%E6%B2%96%E8%99%9B%E8%87%B3%E5%BE%B7%E7%9C%9F%E7%B6%93.pdf"
+  },
+  "S-Z149-3": {
+    "name": "浙江书局刊《列子注》第二册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NLC892-411999024330-38220_%E5%88%97%E5%AD%90%E6%B3%A8_%E7%AC%AC2%E5%86%8A.pdf"
+  },
+  "S-Z149-4": {
+    "name": "光绪二年《列子注》第二册题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANLC892-411999024330-38220_%E5%88%97%E5%AD%90%E6%B3%A8_%E7%AC%AC2%E5%86%8A.pdf"
+  },
+  "S-Z149-5": {
+    "name": "杨伯峻《列子集释》卷五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%88%97%E5%AD%90%E9%9B%86%E9%87%8B/%E5%8D%B705"
+  },
+  "S-Z151": {
+    "name": "《大荒东经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%A4%A7%E8%8D%92%E6%9D%B1%E7%B6%93"
+  },
+  "S-Z153": {
+    "name": "四部丛刊三编 · 《太平御览》第九册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian242-李昉-太平御覽-136-009.djvu"
+  },
+  "S-Z153-2": {
+    "name": "《太平御览》卷三十五 · 旱",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0035"
+  },
+  "S-Z153-3": {
+    "name": "《艺文类聚》卷一百电子本",
+    "url": "https://zh.wikisource.org/zh/%E8%97%9D%E6%96%87%E9%A1%9E%E8%81%9A/%E5%8D%B7100"
+  },
+  "S-Z162": {
+    "name": "汉籍リポジトリ · 山海经卷三",
+    "url": "https://github.com/kanripo/KR5d0054/blob/0879034932dfa109b378c3d89338e5d942379843/KR5d0054_003.txt"
+  },
+  "S-Z163": {
+    "name": "《北山经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E5%8C%97%E5%B1%B1%E7%B6%93"
+  },
+  "S-Z165": {
+    "name": "四部丛刊三编 · 《太平御览》第一二八册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian361-李昉-太平御覽-136-128.djvu"
+  },
+  "S-Z165-2": {
+    "name": "《太平御览》卷九百二十五 · 精卫",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0925"
+  },
+  "S-Z169": {
+    "name": "《海外西经》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93/%E6%B5%B7%E5%A4%96%E8%A5%BF%E7%B6%93"
+  },
+  "S-Z169-2": {
+    "name": "四库本《山海经》卷七转写",
+    "url": "https://zh.wikisource.org/zh/%E5%B1%B1%E6%B5%B7%E7%B6%93_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707"
+  },
+  "S-Z172": {
+    "name": "《笺注陶渊明集》巾箱本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/NCL-09394_%E7%AE%8B%E8%A8%BB%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86.pdf"
+  },
+  "S-Z172-2": {
+    "name": "巾箱本《笺注陶渊明集》题录",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-09394_%E7%AE%8B%E8%A8%BB%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86.pdf"
+  },
+  "S-Z172-3": {
+    "name": "四部丛刊 · 《笺注陶渊明集》第一册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0590-陶潛-箋註陶淵明集-2-1.djvu"
+  },
+  "S-Z172-4": {
+    "name": "四部丛刊本《笺注陶渊明集》卷四",
+    "url": "https://zh.wikisource.org/zh/%E7%AE%8B%E8%A8%BB%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%9B%9B"
+  },
+  "S-Z172-5": {
+    "name": "四库本《陶渊明集》卷四至八",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06050930_陶淵明集·卷四~卷八.djvu"
+  },
+  "S-Z172-6": {
+    "name": "四库本《陶渊明集》卷四转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B74"
+  },
+  "S-Z175": {
+    "name": "周必大《二老堂诗话》四库本",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06069237_二老堂詩話.djvu"
+  },
+  "S-Z175-2": {
+    "name": "《二老堂诗话》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%BA%8C%E8%80%81%E5%A0%82%E8%A9%A9%E8%A9%B1"
+  },
+  "S-Z175-3": {
+    "name": "四库本周必大《文忠集》卷一七七",
+    "url": "https://zh.wikisource.org/wiki/%E6%96%87%E5%BF%A0%E9%9B%86_%28%E5%91%A8%E5%BF%85%E5%A4%A7%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7177"
+  },
+  "S-Z175-4": {
+    "name": "识典 · 《二老堂诗话》",
+    "url": "https://www.shidianguji.com/zh/book/SK3356/chapter/1jphpkoct98ga"
+  },
+  "S-Z176": {
+    "name": "周紫芝《竹坡诗话》四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%AB%B9%E5%9D%A1%E8%A9%A9%E8%A9%B1_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29"
+  },
+  "S-Z176-2": {
+    "name": "周紫芝《竹坡诗话》电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%AB%B9%E5%9D%A1%E8%A9%A9%E8%A9%B1"
+  },
+  "S-Z177": {
+    "name": "吴任臣《山海经广注》卷七",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%B1%B1%E6%B5%B7%E7%B6%93%E5%BB%A3%E6%B3%A8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707"
+  },
+  "S-Z178": {
+    "name": "《酉阳杂俎》卷十四 · 诺皋记上",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%85%89%E9%99%BD%E9%9B%9C%E4%BF%8E/%E5%8D%B7%E5%8D%81%E5%9B%9B"
+  },
+  "S-Z178-2": {
+    "name": "识典 · 唐段少卿酉阳杂俎前集卷十四",
+    "url": "https://www.shidianguji.com/zh/book/SBCK101/chapter/SBCK101_43"
+  },
+  "S-Z178-3": {
+    "name": "识典 · 《酉阳杂俎》卷十四",
+    "url": "https://www.shidianguji.com/zh/book/NA06822/chapter/1k2v5rl971fka"
+  },
+  "S-Z178-4": {
+    "name": "识典 · 唐段少卿酉阳杂俎卷十四",
+    "url": "https://www.shidianguji.com/zh/book/NGJ892412000001754154897/chapter/1lqltgd437pkk"
+  },
+  "S-Z178-5": {
+    "name": "段成式《酉阳杂俎》明万历汪士贤校刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-08569_%E9%85%89%E9%99%BD%E9%9B%9C%E4%BF%8E.pdf"
+  },
+  "S-Z178-6": {
+    "name": "汪士贤本题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-08569_酉陽雜俎.pdf"
+  },
+  "S-Z178-7": {
+    "name": "段成式《酉阳杂俎》明末汲古阁本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/NCL-08570_%E9%85%89%E9%99%BD%E9%9B%9C%E4%BF%8E.pdf"
+  },
+  "S-Z178-8": {
+    "name": "毛氏《津逮秘书》本题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-08570_酉陽雜俎.pdf"
+  },
+  "S-Z178-9": {
+    "name": "《酉阳杂俎》明刊 NCL-15340-0038",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NCL-15340-0038_%E9%85%89%E9%99%BD%E9%9B%9C%E4%BF%8E.pdf"
+  },
+  "S-Z178-10": {
+    "name": "《酉阳杂俎》明刊二十卷题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-15340-0038_酉陽雜俎.pdf"
+  },
+  "S-Z180": {
+    "name": "《述异记》明刊 NCL-15340-0003",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NCL-15340-0003_%E8%BF%B0%E7%95%B0%E8%A8%98.pdf"
+  },
+  "S-Z180-2": {
+    "name": "明本《述异记》题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-15340-0003_述異記.pdf"
+  },
+  "S-Z180-3": {
+    "name": "《述异记》会稽商氏刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/NCL-15278-0005_%E8%BF%B0%E7%95%B0%E8%A8%98.pdf"
+  },
+  "S-Z180-4": {
+    "name": "商氏本题录",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-15278-0005_述異記.pdf"
+  },
+  "S-Z180-5": {
+    "name": "《述异记》四库本",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06047412_述異記·卷上~卷下.djvu"
+  },
+  "S-Z180-6": {
+    "name": "四库本《述异记》卷上转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%BF%B0%E7%95%B0%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8A"
+  },
+  "S-Z181": {
+    "name": "四库本《述异记》提要转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%BF%B0%E7%95%B0%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"
+  },
+  "S-Z182": {
+    "name": "四库本《述异记》卷下转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%BF%B0%E7%95%B0%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8B"
+  },
+  "S-Z183": {
+    "name": "《梁书》卷十四 · 任昉",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%A2%81%E6%9B%B8/%E5%8D%B714"
+  },
+  "S-Z183-2": {
+    "name": "《北齐书》卷七 · 武成帝",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B77"
+  },
+  "S-Z187": {
+    "name": "四库本《隋书》卷二十一至二十二",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06056604_隋書·卷二十一~卷二十二.djvu"
+  },
+  "S-Z187-2": {
+    "name": "《隋书》卷二十二五行上点校本",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8/%E5%8D%B722"
+  },
+  "S-Z187-3": {
+    "name": "四库本《隋书》卷二十二转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B722"
+  },
+  "S-Z188": {
+    "name": "四部丛刊三编 · 《太平御览》第一二二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian355-李昉-太平御覽-136-122.djvu"
+  },
+  "S-Z188-2": {
+    "name": "《太平御览》卷八百八十 · 地生毛",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0880"
+  },
+  "S-Z189": {
+    "name": "《隋书》卷二十一天文下点校本",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8/%E5%8D%B721"
   }
 }

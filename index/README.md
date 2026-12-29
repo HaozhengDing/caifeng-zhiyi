@@ -39,3 +39,8 @@
 - [如愿坐哪一条船回家](../topics/wish.md)
 - [如愿不见了，年头该留下什么](../topics/broom.md)
 - [过了洞庭，谁把信带上岸](../topics/letter.md)
+- [夸父最后走到了哪里](../topics/kuafu.md)
+- [应龙去了南方，北边先清沟](../topics/north-water.md)
+- [精卫的名字排在哪一行](../topics/jingwei.md)
+- [形夭无千岁，还是刑天舞干戚](../topics/five-words.md)
+- [地生毛，长安还是长城](../topics/earth-hair.md)
