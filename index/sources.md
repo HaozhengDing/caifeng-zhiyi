@@ -111,3 +111,18 @@
 | [S-P18 · 中国吉林网 · 郭帅](https://culture.cnjiwang.com/gxt/202402/3822239.html) | culture.cnjiwang.com | [P18　一个古水名如何落到今天的湖面](../cards/P18.md) |
 | [S-P19 · 乾安县政府介绍](https://news.cnjiwang.com/dyxw_kx/202010/3236709.html) | news.cnjiwang.com | [P19　三处湖岸遗址，第四处在哪里](../cards/P19.md) |
 | [S-P19-2 · 2016 年调查简报节选](https://m.fx361.com/news/2018/0320/15510417.html) | m.fx361.com | [P19　三处湖岸遗址，第四处在哪里](../cards/P19.md) |
+| [S-P20 · 哈佛藏《武定府志》第二册](https://upload.wikimedia.org/wikipedia/commons/2/20/Harvard_drs_48431483_%E6%AD%A6%E5%AE%9A%E5%BA%9C%E5%BF%97_v.2%E5%8D%B7%E5%9B%9B--%E4%B8%83.pdf) | upload.wikimedia.org | [P20　哪一夜的灯替哪种庄稼占岁](../cards/P20.md)　[P21　院中灰囤和绕屋的灰线](../cards/P21.md)　[P22　五月不晒席，府志如何引《异苑》](../cards/P22.md)　[P23　七夕，谁给牛过生日](../cards/P23.md) |
+| [S-P20-2 · 识典古籍 · 风俗物产志](https://www.shidianguji.com/book/HY0308/chapter/1kgoyrlpcudk8) | www.shidianguji.com | [P21　院中灰囤和绕屋的灰线](../cards/P21.md)　[P22　五月不晒席，府志如何引《异苑》](../cards/P22.md) |
+| [S-P24 · 《阳信县志》岁时转录](https://shandong-chorography.org/database/cd3/section/1/article/547/) | shandong-chorography.org | [P24　阳信打囤以后，地上的谷物怎么办](../cards/P24.md)　[P25　二月二邻里相送的“蝎子”](../cards/P25.md)　[P26　中秋切下一小块，留给谁](../cards/P26.md) |
+| [S-P24-2 · 县志总目提要](https://shandong-chorography.org/database/fa01/section/4/article/301/) | shandong-chorography.org | [P24　阳信打囤以后，地上的谷物怎么办](../cards/P24.md)　[P25　二月二邻里相送的“蝎子”](../cards/P25.md)　[P26　中秋切下一小块，留给谁](../cards/P26.md) |
+| [S-P27 · 《阳信年鉴》朱万祥](https://shandong-chorography.org/database/cd3/section/2/article/122/) | shandong-chorography.org | [P27　从菜地里的葫芦看到梨园里的花](../cards/P27.md) |
+| [S-P27-2 · 年鉴编辑说明](https://shandong-chorography.org/database/cd3/section/2/article/135/) | shandong-chorography.org | [P27　从菜地里的葫芦看到梨园里的花](../cards/P27.md) |
+| [S-P27-3 · 山东方志目录](https://shandong-chorography.org/database/fa01/section/1/article/250/) | shandong-chorography.org | [P27　从菜地里的葫芦看到梨园里的花](../cards/P27.md) |
+| [S-P28 · 《章丘县志》礼仪习俗](https://shandong-chorography.org/database/c1a/section/2/article/593/) | shandong-chorography.org | [P28　送粥米以后，谁家能分到汤](../cards/P28.md)　[P29　起轿包、落脚面和送小饭](../cards/P29.md)　[P33　七十年代，章丘用什么车迎亲](../cards/P33.md)　[P34　同一节里的两次温锅](../cards/P34.md)　[P36　送浆水与出殡，续志保留了哪些环节](../cards/P36.md) |
+| [S-P28-2 · 县志总目提要](https://shandong-chorography.org/database/fa01/section/4/article/178/?reflow=original) | shandong-chorography.org | [P28　送粥米以后，谁家能分到汤](../cards/P28.md)　[P29　起轿包、落脚面和送小饭](../cards/P29.md)　[P34　同一节里的两次温锅](../cards/P34.md) |
+| [S-P30 · 《章丘市志》礼仪习俗](https://shandong-chorography.org/database/c1a/section/12/article/658/) | shandong-chorography.org | [P30　婚礼前夜铺房，次日谁随新娘去](../cards/P30.md)　[P33　七十年代，章丘用什么车迎亲](../cards/P33.md)　[P35　楼房温锅与农村上梁](../cards/P35.md)　[P36　送浆水与出殡，续志保留了哪些环节](../cards/P36.md)　[P37　八仙桌和圆桌，客人坐在哪儿](../cards/P37.md) |
+| [S-P30-2 · CiNii 书目 BB05604324](https://ci.nii.ac.jp/ncid/BB05604324?l=ja) | ci.nii.ac.jp | [P30　婚礼前夜铺房，次日谁随新娘去](../cards/P30.md)　[P35　楼房温锅与农村上梁](../cards/P35.md)　[P36　送浆水与出殡，续志保留了哪些环节](../cards/P36.md)　[P37　八仙桌和圆桌，客人坐在哪儿](../cards/P37.md) |
+| [S-P31 · 《济南市志》婚嫁](https://shandong-chorography.org/database/b1/section/20/article/51/) | shandong-chorography.org | [P31　送小饭，济南志书怎样解释](../cards/P31.md) |
+| [S-P31-2 · 市志第七册提要](https://shandong-chorography.org/database/fa01/section/4/article/95/) | shandong-chorography.org | [P31　送小饭，济南志书怎样解释](../cards/P31.md) |
+| [S-P32 · 《山东省志·民俗志》回门](https://shandong-chorography.org/database/a/section/81/article/169/) | shandong-chorography.org | [P32　回门路远，可否到近处坐一坐](../cards/P32.md) |
+| [S-P32-2 · 省志总目提要](https://shandong-chorography.org/database/fa01/section/4/article/82/) | shandong-chorography.org | [P32　回门路远，可否到近处坐一坐](../cards/P32.md) |
