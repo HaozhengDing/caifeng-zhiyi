@@ -44,3 +44,7 @@
 - [精卫的名字排在哪一行](../topics/jingwei.md)
 - [形夭无千岁，还是刑天舞干戚](../topics/five-words.md)
 - [地生毛，长安还是长城](../topics/earth-hair.md)
+- [明年，军队到了哪里](../topics/jin-march.md)
+- [亲手拾起的那一撮，能记到哪一天](../topics/han-wan.md)
+- [平江童谣唱的是行还是逃](../topics/march-song.md)
+- [米船不到，漏瓶还在收米](../topics/rice-boat.md)
