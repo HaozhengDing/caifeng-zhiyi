@@ -386,5 +386,37 @@
   "S-Z13": {
     "name": "文库转写",
     "url": "https://zh.wikisource.org/zh-hant/閱微草堂筆記/卷1"
+  },
+  "S-P13": {
+    "name": "中国非遗网 · Ⅹ-94",
+    "url": "https://www.ihchina.cn/ccr_detail/15231/"
+  },
+  "S-P14": {
+    "name": "光明日报 · 鲍盛华",
+    "url": "https://www.ihchina.cn/news_1_details/10151.html"
+  },
+  "S-P15": {
+    "name": "央广网 · 访张文",
+    "url": "https://jl.cnr.cn/gstjjl/20211226/t20211226_525698174.shtml"
+  },
+  "S-P16": {
+    "name": "人民日报 · 耿磊整理",
+    "url": "https://www.news.cn/politics/20261205/aa1c09ad3f1842eca9441543e7564e36/c.html"
+  },
+  "S-P17": {
+    "name": "《辽史》文库点校本",
+    "url": "https://zh.wikisource.org/zh-hant/遼史/卷32"
+  },
+  "S-P18": {
+    "name": "中国吉林网 · 郭帅",
+    "url": "https://culture.cnjiwang.com/gxt/202402/3822239.html"
+  },
+  "S-P19": {
+    "name": "乾安县政府介绍",
+    "url": "https://news.cnjiwang.com/dyxw_kx/202010/3236709.html"
+  },
+  "S-P19-2": {
+    "name": "2016 年调查简报节选",
+    "url": "https://m.fx361.com/news/2018/0320/15510417.html"
   }
 }

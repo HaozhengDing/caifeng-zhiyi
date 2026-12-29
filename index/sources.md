@@ -103,3 +103,11 @@
 | [S-Z11 · 文库转写](https://zh.wikisource.org/zh-hans/剪燈新話/2) | zh.wikisource.org | [Z11　牡丹灯记](../cards/Z11.md) |
 | [S-Z12 · 文库转写](https://zh.wikisource.org/zh-hant/聊齋志異/第01卷) | zh.wikisource.org | [Z12　劳山道士](../cards/Z12.md) |
 | [S-Z13 · 文库转写](https://zh.wikisource.org/zh-hant/閱微草堂筆記/卷1) | zh.wikisource.org | [Z13　〔老学究问书光〕](../cards/Z13.md) |
+| [S-P13 · 中国非遗网 · Ⅹ-94](https://www.ihchina.cn/ccr_detail/15231/) | www.ihchina.cn | [P13　查干淖尔冬捕习俗，申报栏怎样写](../cards/P13.md) |
+| [S-P14 · 光明日报 · 鲍盛华](https://www.ihchina.cn/news_1_details/10151.html) | www.ihchina.cn | [P14　雪扫开以后，哪一处先插旗](../cards/P14.md) |
+| [S-P15 · 央广网 · 访张文](https://jl.cnr.cn/gstjjl/20211226/t20211226_525698174.shtml) | jl.cnr.cn | [P15　渔把头说的两种“眼”](../cards/P15.md) |
+| [S-P16 · 人民日报 · 耿磊整理](https://www.news.cn/politics/20261205/aa1c09ad3f1842eca9441543e7564e36/c.html) | www.news.cn | [P16　哪些鱼留下，头鱼又到哪里去](../cards/P16.md) |
+| [S-P17 · 《辽史》文库点校本](https://zh.wikisource.org/zh-hant/遼史/卷32) | zh.wikisource.org | [P17　凿冰取鱼列在哪一次捺钵里](../cards/P17.md) |
+| [S-P18 · 中国吉林网 · 郭帅](https://culture.cnjiwang.com/gxt/202402/3822239.html) | culture.cnjiwang.com | [P18　一个古水名如何落到今天的湖面](../cards/P18.md) |
+| [S-P19 · 乾安县政府介绍](https://news.cnjiwang.com/dyxw_kx/202010/3236709.html) | news.cnjiwang.com | [P19　三处湖岸遗址，第四处在哪里](../cards/P19.md) |
+| [S-P19-2 · 2016 年调查简报节选](https://m.fx361.com/news/2018/0320/15510417.html) | m.fx361.com | [P19　三处湖岸遗址，第四处在哪里](../cards/P19.md) |
