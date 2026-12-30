@@ -207,11 +207,13 @@ def main():
     checked_links = set()
     for p in [ROOT / 'README.md', *(p for d in ['index', 'cards', 'docs', 'topics'] for p in (ROOT/d).glob('*.md'))]:
         content = p.read_text(encoding='utf-8')
+        # The tag catalogue has thousands of section links. Scan its anchors once.
+        markers = set(re.findall(r'id="([^"]+)"', content))
         for dest in re.findall(r'\]\(([^)]+)\)', content):
             if dest.startswith('https://'):
                 continue
             if dest.startswith('#'):
-                require(f'id="{dest[1:]}"' in content, (p, dest))
+                require(dest[1:] in markers, (p, dest))
                 continue
             key = (p.parent, dest)
             if key in checked_links:
