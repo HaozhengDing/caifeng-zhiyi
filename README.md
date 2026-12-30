@@ -251,10 +251,42 @@
 | [听了丈夫的遗言，会不会获罪](topics/motive-order.md) | 唐赐案三公郎的姓名、字序和赦前二字 |
 | [楼上的笑声到了楼下](topics/falling-mouse.md) | 虞家的腐鼠、狐父的食物与一场没有发生的变化 |
 | [船上要有四时吃食](topics/wine-boat.md) | 郑泉、毕卓与煮鹅蛋待客的孔静 |
+| [送行的人都回去了](topics/last-voice.md) | 集本三首、《文选》一首和挽歌门倒过来的两段 |
+| [三夜船上话和两次祭文](topics/harvest-night.md) | 敬远还在时，水边歇息的人说过什么 |
+| [琴弦不调，余年不够](topics/strings-silent.md) | 分开读奔弟丧的大字与求代死的夹注 |
+| [谁摇铃，谁叫左右唱](topics/road-bell.md) | 庾晞、武陵王、袁山松和桓伊 |
+| [从执绋到两支歌](topics/burial-song.md) | 田横门客、劳歌和新礼争论 |
+| [三章下面还是二曲](topics/third-dirge.md) | 看明活字本的于寶和干宝卷十六的止处 |
+| [北窗听歌与酒店寻人](topics/lamp-on.md) | 太妃的年次、范晔的贬所和颜延之所唱 |
+| [借头和斗族](topics/borrowed-head.md) | 把装扮、儿戏与史官解释分开 |
+| [六验和七个名字](topics/six-names.md) | 李旦之后是否另数郑鲜之 |
+| [脆姜带不回家](topics/ginger-home.md) | 王胡的目击、长安僧的传述与《广记》小字 |
+| [两次七日和一封家信](topics/warm-letter.md) | 心下冷、心不冷、心下不冷 |
+| [窗边的手，床前的亲人](topics/aunt-fei.md) | 谁看见金光，哪个本子有王琰的亲属 |
+| [两只白鹤站在屏风上](topics/two-cranes.md) | 彭子乔没梦，杜道荣没睡熟 |
+| [重新熬的一锅粥](topics/blood-gruel.md) | 两次熬粥和六事、三验的交界 |
+| [十卷、一卷和两个十一卷](topics/wang-eleven.md) | 王琰与王曼颖的书名、卷数与亲属 |
+| [请批评，来的是一封赞信](topics/letter-round.md) | 慧皎和曼颖的往还、僧果的在场 |
+| [寒雪时把柴米送进闾里](topics/cloth-warm.md) | 未说完的话、军衣、布帆与借来的绛 |
+| [屋柱劈下多少，荐草给谁](topics/guest-mat.md) | 范逵投宿、母亲留客、读书人的大被 |
+| [收起锯屑，留下薤白](topics/bamboo-spare.md) | 船官、伐蜀、种菜和不帮忙的参军 |
+| [谁做鱼官，谁收了那一坩](topics/fish-post.md) | 吴录、世说、御览三处对读，核到国图影页 |
+| [盐池、监池和雷池](topics/salt-office.md) | 从一本作监回查两种吴志，另看米与鱼 |
+| [谢玄说昨天钓的鱼](topics/one-crock.md) | 释名、作鲊、问供养与太湖四十坩 |
+| [白蛟吃过就没了，白鱼要试才知道](topics/white-dragon.md) | 淋池、费长房买鲊和张华辨龙 |
+| [鹤门是湖，是洞，还是一处鱼池](topics/crane-gate.md) | 二客吊母、后湖浴者与两种地名 |
+| [钓起赤梭还是织梭](topics/fishing-shuttle.md) | 雷泽、都昌钓矶、九重天门和官柳 |
+| [牵舟过湾的时候](topics/bay-wind.md) | 彭蠡湖喂乌、牵舟、祈行和上下皆举帆 |
+| [地神喂乳，江神受查](topics/river-judge.md) | 两则江神故事和柳萇墓月日校记 |
+| [洞里石头像鱼，树上的真是鱼吗](topics/fish-path.md) | 彭泽垂鱼洞与德化飞鱼径 |
+| [“梁山祖”下一行如何校读](topics/tomb-date.md) | 岁、月、官署、墓主表字和两条按语 |
+| [她想听一声挽歌](topics/silent-road.md) | 暂葬的解释、丧家的开销和两处小注 |
+| [一条舍不得丢的破船](topics/old-boat.md) | 谁在哭，谁在搬，谁听见最后的笑 |
+| [先拿新钱来试](topics/new-coins.md) | 两家扔脏东西，两种钱财的解释 |
 
 ## 现有规模
 
-**1440 条资料、78 个复核问题**，2021 个来源入口、2116 条正式关系、239 篇对读专题。本次进度见[第 05 轮报告](docs/05.md)和[全部查阅批次](docs/rounds.md)。
+**1560 条资料、90 个复核问题**，2132 个来源入口、2329 条正式关系、271 篇对读专题。本次进度见[第 05 轮报告](docs/05.md)和[全部查阅批次](docs/rounds.md)。
 
 ## 第一辑
 
