@@ -138,10 +138,35 @@
 | [酒席上的一只木枕](topics/wood-pillow.md) | 失言、伤人、误传的死讯和赙钱 |
 | [比官吏先到的消息](topics/village-talk.md) | 乌鸦与神雀、邮亭的猪、薛宣劝归和韩延寿问俗 |
 | [胡组服期满了，孩子还舍不得](topics/two-nurses.md) | 两位乳母、两种姓和一封迟到的上书 |
+| [二十卷、三十卷与一卷的《幽明录》](topics/twenty-rolls.md) | 目录、史略正文和严懋垣的四个本子 |
+| [魏文帝、张华和写作“筠”的吴均](topics/three-signatures.md) | 旧志明署、新志承上与吴氏传 |
+| [外任的人怎样往家里送给养](topics/family-rations.md) | 三吏、五吏、买牛、谷贱与禁运 |
+| [两斛白米到底给谁](topics/two-hu.md) | 每月、母月、母白米与卷四一二两页 |
+| [劝酒少些的那封信被抄了几次](topics/drink-letter.md) | 酣法与酣酒、衡阳与衡山、义康与义季 |
+| [一顿饭怎样分给所有人](topics/one-meal.md) | 郊与郢、野老与大蒐、饭门题宋书 |
+| [从母亲爱吃焦饭到她再看见儿子](topics/pot-crust.md) | 数斗、数升和饭门的孙息 |
+| [那条蛇回来两次，第三次呢](topics/snake-room.md) | 虞愿的回答、解质、释蛇和越王石 |
+| [有人怕做太守太富，有人家里有八个孤儿](topics/poor-prefect.md) | 王晋平、张融和邱仲起的三种材料 |
+| [晋安改晋平，什么时候改回去](topics/renamed-county.md) | 钱大昕、三山志、郡县和封王的年表 |
+| [二月减半，减谁的收入](topics/county-income.md) | 田租、田禄、禄秩和同月三日 |
+| [一甲子里找不到的那个正月初一](topics/grass-rain.md) | 《南史》雨草、汪曰桢手稿和陈垣历表 |
+| [按月朔倒查，能改几处干支](topics/three-calendar-tests.md) | 广州曲赦、两王改封和定刑 |
+| [买羊的人次日再看，绳子还在](topics/sheep-price.md) | 宋宗二姓、两处钱数与引语归属 |
+| [五岁孩子开口，亡父借他一一教子](topics/child-voice.md) | 公孙达的信、姓书和日本故事中的贾谊 |
+| [谁先唾，唾出了什么](topics/spit-two.md) | 鱼与獭、桃树、金盘和玉女 |
+| [白李三千年，是谁记得](topics/plum-speaker.md) | 度索君、南海君和无标点的两个曰 |
+| [从屋内的承尘到街上的栾侯](topics/shrimp-offering.md) | 汉川、汉中、水鸟和方志省去的鲊菜 |
+| [夜里是谁听见枕头说话](topics/talking-pillow.md) | 饭函、饮缶与魏文帝以后的景初 |
+| [故太守夜里重算建房钱](topics/dead-ledger.md) | 六百、二百余、发奏和姓氏 |
+| [一钗认坟，一钗误报死讯](topics/door-pin.md) | 迁坟、误发丧和盆底的眼 |
+| [载吏一程，换来一条不能告诉父母的禁令](topics/death-list.md) | 周式、寄书和《法苑珠林》的分组 |
+| [半夜喊人，有几个人跟着出门](topics/night-call.md) | 陈阿登、张姑子、筝笛浦和阿香 |
+| [田里的稻，水里的刀，死后的征书](topics/rice-knife.md) | 郭翻让田、酬刀和一道公文 |
+| [衣角夹在门里，后来又在棺盖下](topics/hems.md) | 营陵见妻、李善两引《列异传》和胡克家校题 |
 
 ## 现有规模
 
-**961 条资料、32 个复核问题**，1386 个来源入口、1240 条正式关系、126 篇对读专题。本次进度见[第 05 轮报告](docs/05.md)和[全部查阅批次](docs/rounds.md)。
+**1096 条资料、40 个复核问题**，1614 个来源入口、1465 条正式关系、151 篇对读专题。本次进度见[第 05 轮报告](docs/05.md)和[全部查阅批次](docs/rounds.md)。
 
 ## 第一辑
 
