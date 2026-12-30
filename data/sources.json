@@ -3722,5 +3722,545 @@
   "S-Z527": {
     "name": "《世说新语》贤媛第十九",
     "url": "https://zh.wikisource.org/zh-hant/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E8%B3%A2%E5%AA%9B"
+  },
+  "S-Z530": {
+    "name": "《异苑》卷七 · 电子分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%95%B0%E8%8B%91/%E5%8D%B707"
+  },
+  "S-Z531": {
+    "name": "四库本《异苑》十卷 · CADAL 06050854",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06050854_異苑·卷一~卷十.djvu"
+  },
+  "S-Z532": {
+    "name": "《太平御览》四部丛刊三编第135册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian368-李昉-太平御覽-136-135.djvu"
+  },
+  "S-Z532-2": {
+    "name": "四部丛刊三编第135册第19图转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3ASibu_Congkan_Sanbian368-%E6%9D%8E%E6%98%89-%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD-136-135.djvu/19"
+  },
+  "S-Z532-3": {
+    "name": "《太平御览》卷九百八十四四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B70984"
+  },
+  "S-Z533": {
+    "name": "《艺文类聚》卷八十一，分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%97%9D%E6%96%87%E9%A1%9E%E8%81%9A/%E5%8D%B7081"
+  },
+  "S-Z533-2": {
+    "name": "《艺文类聚》卷八十一，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%97%9D%E6%96%87%E9%A1%9E%E8%81%9A_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7081"
+  },
+  "S-Z534": {
+    "name": "《三国志》卷一魏武帝纪",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701"
+  },
+  "S-Z535": {
+    "name": "《三国志》卷二十一王粲传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B721"
+  },
+  "S-Z535-2": {
+    "name": "《三国志》卷六刘表传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B706"
+  },
+  "S-Z536": {
+    "name": "乾隆《襄阳府志》卷三十九杂识上，文件标卷四十，NLC 8551",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/NLC403-312001072819-8551_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E5%9B%9B%E5%8D%81.pdf"
+  },
+  "S-Z536-2": {
+    "name": "乾隆《襄阳府志》目录 · NLC 1178",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/NLC403-312001072819-1178_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E4%B8%80.pdf"
+  },
+  "S-Z536-3": {
+    "name": "《襄阳府志》杂识上，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/HY4598/chapter/1kskc6h9ij3ua"
+  },
+  "S-Z538": {
+    "name": "乾隆《襄阳府志》卷四山川，文件标卷五，NLC 85354",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/NLC403-312001072819-85354_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E4%BA%94.pdf"
+  },
+  "S-Z538-2": {
+    "name": "乾隆《襄阳府志》卷四山川，文件标卷五，NLC 22386",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/NLC403-312001072819-22386_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E4%BA%94.pdf"
+  },
+  "S-Z539": {
+    "name": "《神农本草经》三卷电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%A5%9E%E5%86%9C%E6%9C%AC%E8%8D%89%E7%BB%8F"
+  },
+  "S-Z539-2": {
+    "name": "《神农本草经》三卷 · 日本国立国会图书馆 2535673",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/NDL2535673_%E7%A5%9E%E8%BE%B2%E6%9C%AC%E8%8D%89%E7%B6%933%E5%8D%B7.pdf"
+  },
+  "S-Z540": {
+    "name": "黄伯思《东观余论》卷上，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/NGJ89241199902000342828/chapter/1lvggzws0rtvk"
+  },
+  "S-Z540-2": {
+    "name": "《东观余论》卷上，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%9D%B1%E8%A7%80%E9%A4%98%E8%AB%96_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E4%B8%8A"
+  },
+  "S-Z542-2": {
+    "name": "《容斋四笔》卷四，四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AE%B9%E9%BD%8B%E9%9A%A8%E7%AD%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%9B%9B%E7%AD%86%E5%8D%B7%E5%9B%9B"
+  },
+  "S-Z542-3": {
+    "name": "《容斋四笔》卷四，分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AE%B9%E9%BD%8B%E5%9B%9B%E7%AD%86/%E5%8D%B7%E5%9B%9B"
+  },
+  "S-Z542-4": {
+    "name": "《容斋四笔》卷四，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AE%B9%E9%BD%8B%E5%9B%9B%E7%AD%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B704"
+  },
+  "S-Z544": {
+    "name": "《本草纲目》卷十 · CADAL 06048791",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06048791_本草綱目·卷十.djvu"
+  },
+  "S-Z544-2": {
+    "name": "《本草纲目》卷十，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710"
+  },
+  "S-Z544-3": {
+    "name": "《本草纲目》金石之四分部本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E9%87%91%E7%9F%B3%E4%B9%8B%E5%9B%9B"
+  },
+  "S-Z546": {
+    "name": "《侯鲭录》卷一至四 · CADAL 06048866",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06048866_侯鯖錄·卷一~卷四.djvu"
+  },
+  "S-Z546-2": {
+    "name": "赵令畤《侯鲭录》卷一分卷本",
+    "url": "https://zh.wikisource.org/wiki/%E4%BE%AF%E9%AF%96%E9%8C%84/%E5%8D%B7%E7%AC%AC%E4%B8%80"
+  },
+  "S-Z547": {
+    "name": "《说郛》卷十八下，四库本转写",
+    "url": "https://zh.wikisource.org/zh/%E8%AA%AC%E9%83%9B_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7018%E4%B8%8B"
+  },
+  "S-Z548": {
+    "name": "杨慎《丹铅总录》卷八，四库本转写",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%B9%E9%89%9B%E7%B8%BD%E9%8C%B2_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708"
+  },
+  "S-Z551": {
+    "name": "咸丰《阆中县志》卷七、八，NLC 48213",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/NLC403-312001077621-48213_%E9%96%AC%E4%B8%AD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%92%B8%E8%B1%90%E5%85%83%E5%B9%B4%281851%29_%E5%8D%B7%E5%85%AB.pdf"
+  },
+  "S-Z551-2": {
+    "name": "咸丰《阆中县志》卷七、八，NLC 89695",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/NLC403-312001077621-89695_%E9%96%AC%E4%B8%AD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%92%B8%E8%B1%90%E5%85%83%E5%B9%B4%281851%29_%E5%8D%B7%E5%85%AB.pdf"
+  },
+  "S-Z551-3": {
+    "name": "《阆中县志》志余，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/NLG312001077621/chapter/1ljy83ybelt0b"
+  },
+  "S-Z552": {
+    "name": "文渊阁四库全书第九八二册 · 御定渊鉴类函",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0982冊.djvu"
+  },
+  "S-Z552-2": {
+    "name": "文渊阁四库全书第九八二册，762 图转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0982%E5%86%8A.djvu/762"
+  },
+  "S-Z553": {
+    "name": "《酒概》卷一",
+    "url": "https://zh.wikisource.org/wiki/%E9%85%92%E6%A7%AA/%E5%8D%B7%E4%B8%80"
+  },
+  "S-Z532-4": {
+    "name": "《太平御览》四部丛刊三编第八十二册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian315-李昉-太平御覽-136-082.djvu"
+  },
+  "S-Z532-5": {
+    "name": "《太平御览》卷五百五十九四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%BA%94%E7%99%BE%E4%BA%94%E5%8D%81%E4%B9%9D"
+  },
+  "S-Z532-6": {
+    "name": "《太平御览》卷五百五十九四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70559"
+  },
+  "S-Z532-7": {
+    "name": "《太平御览》卷五百五十九分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0559"
+  },
+  "S-Z539-3": {
+    "name": "日本国立国会图书馆《神农本草经》影像说明",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANDL2535673_%E7%A5%9E%E8%BE%B2%E6%9C%AC%E8%8D%89%E7%B6%933%E5%8D%B7.pdf"
+  },
+  "S-Z540-3": {
+    "name": "《东观余论》第一册，国图藏宋刻本 · NLC 405027",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/NLC892-412004000883-405027_%E6%9D%B1%E8%A7%80%E9%A4%98%E8%AB%96_%E4%B8%8D%E5%88%86%E5%8D%B7_%E5%AE%8B%E7%B4%B9%E8%88%88%E5%88%BB%E6%9C%AC_%E7%AC%AC1%E5%86%8A.pdf"
+  },
+  "S-Z540-4": {
+    "name": "《东观余论》第一册，文件说明",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANLC892-412004000883-405027_%E6%9D%B1%E8%A7%80%E9%A4%98%E8%AB%96_%E4%B8%8D%E5%88%86%E5%8D%B7_%E5%AE%8B%E7%B4%B9%E8%88%88%E5%88%BB%E6%9C%AC_%E7%AC%AC1%E5%86%8A.pdf"
+  },
+  "S-Z541": {
+    "name": "《津逮秘书》第六十九册，国立公文书馆藏",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/NAJDA-371-0002_%E6%B4%A5%E9%80%AE%E7%A7%98%E6%9B%B8_%E7%AC%AC69%E5%86%8A%E7%9B%AE.pdf"
+  },
+  "S-Z541-2": {
+    "name": "《东观余论》二卷，国家图书馆 NCL 07086",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/NCL-07086_%E6%9D%B1%E8%A7%80%E9%A4%98%E8%AB%96.pdf"
+  },
+  "S-Z541-3": {
+    "name": "NCL 07086 目录说明与行款",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-07086_%E6%9D%B1%E8%A7%80%E9%A4%98%E8%AB%96.pdf"
+  },
+  "S-Z541-4": {
+    "name": "楼钥《攻媿集》四部丛刊本第二十册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan1147-樓鑰-攻媿集-30-20.djvu"
+  },
+  "S-Z541-5": {
+    "name": "《攻媿集》卷七十六，四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%94%BB%E5%AA%BF%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%83%E5%8D%81%E5%85%AD"
+  },
+  "S-Z541-6": {
+    "name": "《攻媿集》卷七十六，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%94%BB%E5%AA%BF%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7076"
+  },
+  "S-Z541-7": {
+    "name": "《王氏书苑》东观余论附录，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/NA06444/chapter/1kcjtf0wl6146"
+  },
+  "S-Z541-8": {
+    "name": "史睿《宋本〈东观余论〉考》，北京大学中国古代史研究中心文章转载",
+    "url": "https://www.a-site.cn/article/735530.html"
+  },
+  "S-Z553-2": {
+    "name": "《酒概》目录，题沈沈",
+    "url": "https://zh.wikisource.org/zh-hant/%E9%85%92%E6%A7%AA"
+  },
+  "S-Z555": {
+    "name": "《晋书》卷三十四羊祜、杜预",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7034"
+  },
+  "S-Z560": {
+    "name": "《证类本草》卷三电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%AD%89%E9%A1%9E%E6%9C%AC%E8%8D%89/3"
+  },
+  "S-Z561": {
+    "name": "《太平御览》卷四百九十七分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0497"
+  },
+  "S-Z562": {
+    "name": "《典论及其他三种》，丛书集成初编，NLC 33536",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/NLC511-023031404025502-33536_%E5%85%B8%E8%AB%96_%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%89%E7%A8%AE.pdf"
+  },
+  "S-Z564": {
+    "name": "《三国志》卷三十七庞统、法正",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B737"
+  },
+  "S-Z565": {
+    "name": "《三国志》卷三十五诸葛亮传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735"
+  },
+  "S-Z567": {
+    "name": "《三国志》卷二十三常林传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B723"
+  },
+  "S-Z569": {
+    "name": "《晋书》卷六十六刘弘、陶侃",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7066"
+  },
+  "S-Z569-2": {
+    "name": "《晋书》卷六十六四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7066"
+  },
+  "S-Z570": {
+    "name": "吴士鉴、刘承幹《晋书斠注》卷六十六",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8%E6%96%A0%E6%B3%A8/%E5%8D%B7066"
+  },
+  "S-Z571": {
+    "name": "《搜神记》第十五卷分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC15%E5%8D%B7"
+  },
+  "S-Z571-2": {
+    "name": "《搜神记》卷十五四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B715"
+  },
+  "S-Z572": {
+    "name": "《太平御览》卷八百八十七四部丛刊三编第123册",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian356-李昉-太平御覽-136-123.djvu"
+  },
+  "S-Z572-2": {
+    "name": "《太平御览》卷八百八十七四部丛刊本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E5%85%AB%E7%99%BE%E5%85%AB%E5%8D%81%E4%B8%83"
+  },
+  "S-Z572-3": {
+    "name": "《太平御览》卷八百八十七分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0887"
+  },
+  "S-Z572-4": {
+    "name": "《太平御览》卷八百八十七四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70887"
+  },
+  "S-Z574": {
+    "name": "《三国志》卷四十八孙皓传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B748"
+  },
+  "S-Z575": {
+    "name": "《搜神记》第十卷分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC10%E5%8D%B7"
+  },
+  "S-Z575-2": {
+    "name": "《搜神记》卷十 · 四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710"
+  },
+  "S-Z576": {
+    "name": "栾保群《天帝》，澳门文化局电子稿",
+    "url": "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10105/2557"
+  },
+  "S-Z577": {
+    "name": "乾隆《襄阳府志》卷五古迹，文件标卷六 · NLC 14521",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001072819-14521_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E5%85%AD.pdf"
+  },
+  "S-Z577-2": {
+    "name": "乾隆《襄阳府志》卷五古迹，文件标卷六 · NLC 2240",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/NLC403-312001072819-2240_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E5%85%AD.pdf"
+  },
+  "S-Z578": {
+    "name": "《记纂渊海》文渊阁四库全书第九三二册",
+    "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0932冊.djvu"
+  },
+  "S-Z578-2": {
+    "name": "四库第九三二册第475图转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0932%E5%86%8A.djvu/475"
+  },
+  "S-Z578-3": {
+    "name": "《广博物志》卷二十三四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%BB%A3%E5%8D%9A%E7%89%A9%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B723"
+  },
+  "S-Z560-2": {
+    "name": "唐慎微《证类本草》卷三，四库本 CADAL 06045083",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06045083_證類本草·卷三.djvu"
+  },
+  "S-Z560-3": {
+    "name": "《重修政和经史证类备用本草》卷三起，CNTS 00082399680 第一文件",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/CNTS-00082399680_1_%E9%87%8D%E4%BF%AE%E6%94%BF%E5%92%8C%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%82%99%E7%94%A8%E6%9C%AC%E8%8D%89._%E5%8D%B73-30.pdf"
+  },
+  "S-Z560-4": {
+    "name": "CNTS 00082399680 底本与调查说明",
+    "url": "https://commons.wikimedia.org/wiki/File:CNTS-00082399680_1_重修政和經史證類備用本草._卷3-30.pdf"
+  },
+  "S-Z570-2": {
+    "name": "陈寿《三国志》卷十五，刘馥传及注文",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B715"
+  },
+  "S-Z576-2": {
+    "name": "澳门特别行政区政府 · 《文化杂志》中文版第105期出版",
+    "url": "https://www.gov.mo/zh-hans/news/273794/?noredirect=zh_hans"
+  },
+  "S-Z581": {
+    "name": "《搜神后记》卷四分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E5%BE%8C%E8%A8%98/04"
+  },
+  "S-Z568": {
+    "name": "乾隆《襄阳府志》卷四十，文件标卷四十一 · NLC 22692",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/NLC403-312001072819-22692_%E8%A5%84%E9%99%BD%E5%BA%9C%E5%BF%97_%E6%B8%85%E4%B9%BE%E9%9A%8625%E5%B9%B4%281760%29_%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%80.pdf"
+  },
+  "S-Z564-2": {
+    "name": "《三国志》卷三十二先主传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732"
+  },
+  "S-Z579": {
+    "name": "《独异志》三卷电子本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%8D%A8%E7%95%B0%E8%AA%8C"
+  },
+  "S-Z584": {
+    "name": "《三国志》卷二十九杜夔传",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B729"
+  },
+  "S-Z595": {
+    "name": "《古今图书集成》官常典第七百十卷",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%98%8E%E5%80%AB%E5%BD%99%E7%B7%A8/%E5%AE%98%E5%B8%B8%E5%85%B8/%E7%AC%AC710%E5%8D%B7"
+  },
+  "S-Z574-2": {
+    "name": "《三国志》存吴志，NCL 01431 第三文件",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NCL-01431_03_%E4%B8%89%E5%9C%8B%E5%BF%97.pdf"
+  },
+  "S-Z574-3": {
+    "name": "《三国志》NCL 01431 第三文件存卷与行款",
+    "url": "https://commons.wikimedia.org/wiki/File%3ANCL-01431_03_%E4%B8%89%E5%9C%8B%E5%BF%97.pdf"
+  },
+  "S-Z569-3": {
+    "name": "四库本《晋书》卷六十五至六十七 · CADAL 06058806",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06058806_晉書·卷六十五~卷六十七.djvu"
+  },
+  "S-Z596": {
+    "name": "洪若皋《临海县志》卷六至七，哈佛燕京图书馆 50777626",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Harvard_drs_50777626_%E8%87%A8%E6%B5%B7%E7%B8%A3%E5%BF%97_v.3%E5%8D%B7%E5%85%AD-%E4%B8%83.pdf"
+  },
+  "S-Z596-2": {
+    "name": "洪若皋《临海县志》卷首至卷二，哈佛燕京图书馆 50777626",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Harvard_drs_50777626_%E8%87%A8%E6%B5%B7%E7%B8%A3%E5%BF%97_v.1%E5%8D%B7%E9%A6%96-%E5%8D%B7%E4%BA%8C%EF%BC%8C%E7%9B%AE%E9%8C%84.pdf"
+  },
+  "S-Z596-3": {
+    "name": "《临海县志》卷七，重印本 NLC 34658 文件标八",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001074550-34658_%E8%87%A8%E6%B5%B7%E7%B8%A3%E8%AA%8C_%E6%B8%85%E6%9C%AB_%E5%8D%B7%E5%85%AB.pdf"
+  },
+  "S-Z596-4": {
+    "name": "《临海县志》卷七，哈佛本识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/HY4727/chapter/1ksgz26gyss9x"
+  },
+  "S-Z597": {
+    "name": "《临海县志》卷十三，哈佛燕京图书馆 50777626",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Harvard_drs_50777626_%E8%87%A8%E6%B5%B7%E7%B8%A3%E5%BF%97_v.7%E5%8D%B7%E5%8D%81%E4%B8%89.pdf"
+  },
+  "S-Z597-2": {
+    "name": "《临海县志》卷十三，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/HY4727/chapter/1ksgz3dqdyk9m"
+  },
+  "S-Z598": {
+    "name": "《晋书》卷十五地理下",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7015"
+  },
+  "S-Z598-2": {
+    "name": "《宋书》卷三十五州郡一",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AE%8B%E6%9B%B8/%E5%8D%B735"
+  },
+  "S-Z598-3": {
+    "name": "《浙江通志》卷七，四库本转写",
+    "url": "https://zh.wikisource.org/zh/%E6%B5%99%E6%B1%9F%E9%80%9A%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7007"
+  },
+  "S-Z598-4": {
+    "name": "文渊阁四库全书第五一九册第298图转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0519%E5%86%8A.djvu/298"
+  },
+  "S-Z599": {
+    "name": "光绪《松阳县志》卷一，NLC 64261",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NLC403-312001074642-64261_%E6%9D%BE%E9%99%BD%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%92%E5%85%83%E5%B9%B4%281875%29_%E5%8D%B7%E4%B8%80.pdf"
+  },
+  "S-Z600": {
+    "name": "《台州外书》卷一，舆地，NLC 62859",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/NLC403-312001074544-62859_%E5%8F%B0%E5%B7%9E%E5%A4%96%E6%9B%B8_%E5%8D%B7%E4%B8%80.pdf"
+  },
+  "S-Z600-2": {
+    "name": "《台州外书》卷一，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/NLG312001074544/chapter/1li9txpnl4k73"
+  },
+  "S-Z601": {
+    "name": "《赤城志》卷二十九至三十二，四库本 CADAL 06062661",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06062661_赤城志·卷二十九~卷三十二.djvu"
+  },
+  "S-Z601-2": {
+    "name": "《赤城志》卷三十二，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B5%A4%E5%9F%8E%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B732"
+  },
+  "S-Z602": {
+    "name": "《赤城志》卷十八至二十一，四库本 CADAL 06062658",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06062658_赤城志·卷十八~卷二十一.djvu"
+  },
+  "S-Z602-2": {
+    "name": "《赤城志》卷十九，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B5%A4%E5%9F%8E%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B719"
+  },
+  "S-Z602-3": {
+    "name": "《赤城志》卷三十五，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B5%A4%E5%9F%8E%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B735"
+  },
+  "S-Z603": {
+    "name": "《浙江通志》卷一百六十五，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%B5%99%E6%B1%9F%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7165"
+  },
+  "S-Z603-2": {
+    "name": "雍正《浙江通志》卷一百六十五，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/SK1007/chapter/1l90l5fqbxp1l"
+  },
+  "S-Z603-3": {
+    "name": "《重修浙江通志稿》人物，文件标一百十九，NLC 30323",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/NLC403-312001070203-30323_%E6%B5%99%E6%B1%9F%E9%80%9A%E5%BF%97%E7%A8%BF_1983_%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E4%B9%9D.pdf"
+  },
+  "S-Z602-4": {
+    "name": "《嘉庆重修一统志》卷二百九十六至二百九十七，四部本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%98%89%E6%85%B6%E9%87%8D%E4%BF%AE%E4%B8%80%E7%B5%B1%E5%BF%97_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E4%BA%8C%E7%99%BE%E4%B9%9D%E5%8D%81%E5%85%AD%E8%87%B3%E4%BA%8C%E7%99%BE%E4%B9%9D%E5%8D%81%E4%B8%83"
+  },
+  "S-Z604": {
+    "name": "《三国志》存吴志，NCL 01431 第二文件",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/NCL-01431_02_%E4%B8%89%E5%9C%8B%E5%BF%97.pdf"
+  },
+  "S-Z604-2": {
+    "name": "《三国志》吴志卷二，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%90%B3%E5%BF%97/%E5%8D%B702"
+  },
+  "S-Z574-4": {
+    "name": "《三国志》吴志卷三，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%90%B3%E5%BF%97/%E5%8D%B703"
+  },
+  "S-Z564-3": {
+    "name": "《三国志》蜀志卷七，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E8%9C%80%E5%BF%97/%E5%8D%B707"
+  },
+  "S-Z565-2": {
+    "name": "《三国志》蜀志卷五，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E8%9C%80%E5%BF%97/%E5%8D%B705"
+  },
+  "S-Z584-2": {
+    "name": "《三国志》魏志卷二十九，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E9%AD%8F%E5%BF%97/%E5%8D%B729"
+  },
+  "S-Z606": {
+    "name": "《太平广记》卷二九一至三百，明沈氏野竹斋本第三十四册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/NLC892-412000001748-20864_%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98_%E7%AC%AC34%E5%86%8A.pdf"
+  },
+  "S-Z606-3": {
+    "name": "《太平广记》卷二九三，分卷标点本",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98/%E5%8D%B7%E7%AC%AC293"
+  },
+  "S-Z606-4": {
+    "name": "《太平广记》卷二九三，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BB%A3%E8%A8%98_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7293"
+  },
+  "S-Z607": {
+    "name": "弘治《赤城新志》嘉靖重刻官守人物表，NLC 77289 文件标二",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NLC403-312001074532-77289_%E8%B5%A4%E5%9F%8E%E6%96%B0%E5%BF%97_%E6%98%8E%E5%98%89%E9%9D%9644%E5%B9%B4%281565%29_%E5%8D%B7%E4%BA%8C.pdf"
+  },
+  "S-Z607-2": {
+    "name": "《赤城新志》嘉靖本序、凡例、目录",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/NLC403-312001074532-34216_%E8%B5%A4%E5%9F%8E%E6%96%B0%E5%BF%97_%E6%98%8E%E5%98%89%E9%9D%9644%E5%B9%B4%281565%29_%E5%8D%B7%E4%B8%80.pdf"
+  },
+  "S-Z607-3": {
+    "name": "《赤城新志》光绪本卷三，官守人物表",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/NLC403-312001074534-34348_%E8%B5%A4%E5%9F%8E%E6%96%B0%E5%BF%97_%E6%B8%85%E5%85%89%E7%B7%9224%E5%B9%B4%281898%29_%E5%8D%B7%E4%B8%89.pdf"
+  },
+  "S-Z607-4": {
+    "name": "《赤城新志》光绪本序、凡例、目录",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/NLC403-312001074534-64553_%E8%B5%A4%E5%9F%8E%E6%96%B0%E5%BF%97_%E6%B8%85%E5%85%89%E7%B7%9224%E5%B9%B4%281898%29_%E5%8D%B7%E4%B8%80.pdf"
+  },
+  "S-Z608": {
+    "name": "《小名录》二卷，民国二十六年印本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NLC511-023031404036799-37194_%E5%B0%8F%E5%90%8D%E9%8C%84.pdf"
+  },
+  "S-Z608-2": {
+    "name": "《小名录》卷上，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/SK1955/chapter/1kghpnynrsbi7"
+  },
+  "S-Z608-3": {
+    "name": "《古今图书集成》第四十八册，庶征典",
+    "url": "https://commons.wikimedia.org/wiki/File:Gujin_Tushu_Jicheng,_Volume_048_(1700-1725).djvu"
+  },
+  "S-Z608-4": {
+    "name": "《古今图书集成》庶征典卷一六三",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%9B%86%E8%B1%A1%E5%BD%99%E7%B7%A8/%E5%BA%B6%E5%BE%B5%E5%85%B8/%E7%AC%AC163%E5%8D%B7"
+  },
+  "S-Z608-5": {
+    "name": "《古今图书集成》第四十八册第139图转写",
+    "url": "https://zh.wikisource.org/wiki/Page%3AGujin_Tushu_Jicheng%2C_Volume_048_%281700-1725%29.djvu/139"
+  },
+  "S-Z609": {
+    "name": "《异苑》卷五，分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%95%B0%E8%8B%91/%E5%8D%B705"
+  },
+  "S-Z609-2": {
+    "name": "《异苑》卷五，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E7%95%B0%E8%8B%91_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
+  },
+  "S-Z609-3": {
+    "name": "《古今图书集成》闺媛典卷三四六",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%98%8E%E5%80%AB%E5%BD%99%E7%B7%A8/%E9%96%A8%E5%AA%9B%E5%85%B8/%E7%AC%AC346%E5%8D%B7"
+  },
+  "S-Z610": {
+    "name": "《艺文类聚》卷八十九，分卷本",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%97%9D%E6%96%87%E9%A1%9E%E8%81%9A/%E5%8D%B7089"
+  },
+  "S-Z610-2": {
+    "name": "《艺文类聚》卷八十九，四库本转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%97%9D%E6%96%87%E9%A1%9E%E8%81%9A_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7089"
   }
 }
