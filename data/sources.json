@@ -7126,5 +7126,437 @@
   "S-Z1080-3": {
     "name": "四库《晋书》卷一〇二转写",
     "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7102"
+  },
+  "S-Z1085": {
+    "name": "《太平御览》四部本含卷五七三",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian317-李昉-太平御覽-136-084.djvu"
+  },
+  "S-Z1085-2": {
+    "name": "《太平御览》卷五七三",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0573"
+  },
+  "S-Z1085-3": {
+    "name": "《太平御览》四部本卷五七三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%BA%94%E7%99%BE%E4%B8%83%E5%8D%81%E4%B8%89"
+  },
+  "S-Z1085-4": {
+    "name": "四库《太平御览》卷五七三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70573"
+  },
+  "S-Z1085-5": {
+    "name": "国图明活字《太平御览》第一一七册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/NLC892-CBM0270-367678_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC117%E5%86%8A.pdf"
+  },
+  "S-Z1085-6": {
+    "name": "国图明抄《太平御览》CBM1490 第六十册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/NLC892-CBM1490-372291_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC60%E5%86%8A.pdf"
+  },
+  "S-Z1086": {
+    "name": "四库《乐府诗集》含卷八十三",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06054441_樂府詩集·卷八十~卷八十三.djvu"
+  },
+  "S-Z1086-2": {
+    "name": "四库《乐府诗集》卷八十三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%A8%82%E5%BA%9C%E8%A9%A9%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7083"
+  },
+  "S-Z1087": {
+    "name": "《太平御览》四部本含卷八〇三、八〇五",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian345-李昉-太平御覽-136-112.djvu"
+  },
+  "S-Z1087-2": {
+    "name": "《太平御览》卷八〇三",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0803"
+  },
+  "S-Z1087-3": {
+    "name": "《太平御览》四部本卷八〇三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E5%85%AB%E7%99%BE%E4%B8%89"
+  },
+  "S-Z1087-4": {
+    "name": "四库《太平御览》卷八〇三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70803"
+  },
+  "S-Z1088": {
+    "name": "《太平御览》卷八〇五",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0805"
+  },
+  "S-Z1088-2": {
+    "name": "《太平御览》四部本卷八〇五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E5%85%AB%E7%99%BE%E4%BA%94"
+  },
+  "S-Z1088-3": {
+    "name": "四库《太平御览》卷八〇五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70805"
+  },
+  "S-Z1089": {
+    "name": "国图明抄《太平御览》CBM1489 第三十三册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-CBM1489-372224_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%8A%84%E6%9C%AC_%E7%AC%AC33%E5%86%8A.pdf"
+  },
+  "S-Z1089-2": {
+    "name": "国图明抄《太平御览》CBM1490 第八十一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NLC892-CBM1490-372312_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC81%E5%86%8A.pdf"
+  },
+  "S-Z1089-3": {
+    "name": "国图明活字《太平御览》第一六二册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/NLC892-CBM0270-367723_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC162%E5%86%8A.pdf"
+  },
+  "S-Z1089-4": {
+    "name": "国图藏安政二年喜多村氏《太平御览》第一三一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NLC892-412000003642-11107_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E7%AC%AC131%E5%86%8A.pdf"
+  },
+  "S-Z1093": {
+    "name": "国图明活字《太平御览》第一四五册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/NLC892-CBM0270-367706_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC145%E5%86%8A.pdf"
+  },
+  "S-Z1093-2": {
+    "name": "国图明抄《太平御览》CBM1490 第七十二册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NLC892-CBM1490-372303_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC72%E5%86%8A.pdf"
+  },
+  "S-Z1093-3": {
+    "name": "国图明抄《太平御览》CBM1489 第三十一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/NLC892-CBM1489-372222_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%8A%84%E6%9C%AC_%E7%AC%AC31%E5%86%8A.pdf"
+  },
+  "S-Z1095": {
+    "name": "四库《吴郡志》含卷四十七",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061291_吳郡志·卷四十六~卷五十.djvu"
+  },
+  "S-Z1095-2": {
+    "name": "四库《吴郡志》卷四十七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B747"
+  },
+  "S-Z1095-3": {
+    "name": "《吴郡志》卷四十七",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97/%E5%8D%B747"
+  },
+  "S-Z1097": {
+    "name": "四库《吴郡志》含卷十八",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061286_吳郡志·卷十八~卷二十一.djvu"
+  },
+  "S-Z1097-2": {
+    "name": "《吴郡志》卷十八",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97/%E5%8D%B718"
+  },
+  "S-Z1097-3": {
+    "name": "四库《吴郡志》卷十八转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B718"
+  },
+  "S-Z1098": {
+    "name": "四库《吴郡志》含卷三十九",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061290_吳郡志·卷三十七~卷四十五.djvu"
+  },
+  "S-Z1098-2": {
+    "name": "《吴郡志》卷三十九",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97/%E5%8D%B739"
+  },
+  "S-Z1098-3": {
+    "name": "四库《吴郡志》卷三十九转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B739"
+  },
+  "S-Z1099": {
+    "name": "四库《松陵集》含女坟湖",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06048218_松陵集·卷四~卷七.djvu"
+  },
+  "S-Z1099-2": {
+    "name": "四库《松陵集》全览转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%9D%BE%E9%99%B5%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%85%A8%E8%A6%BD"
+  },
+  "S-Z1101": {
+    "name": "四库《吴地记》",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06041970_吳地記.djvu"
+  },
+  "S-Z1101-2": {
+    "name": "四库《吴地记》转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E5%9C%B0%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"
+  },
+  "S-Z1101-3": {
+    "name": "《吴地记》",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E5%9C%B0%E8%A8%98"
+  },
+  "S-Z1103": {
+    "name": "四库《吴郡图经续记》",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061266_吳郡圖經續記·卷上~卷下.djvu"
+  },
+  "S-Z1103-2": {
+    "name": "四库《吴郡图经续记》卷下转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E9%83%A1%E5%9C%96%E7%B6%93%E7%BA%8C%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8B"
+  },
+  "S-Z1104": {
+    "name": "四库《越绝书》含卷二",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061128_越絶書·卷一~卷七.djvu"
+  },
+  "S-Z1104-2": {
+    "name": "四库《越绝书》卷二转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B6%8A%E7%B5%95%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B702"
+  },
+  "S-Z1104-3": {
+    "name": "《越绝书》卷二",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B6%8A%E7%B5%95%E6%9B%B8/%E5%8D%B7%E4%BA%8C"
+  },
+  "S-Z1105": {
+    "name": "《吴越春秋》四部丛刊本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/SSID-12398622_%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_1.pdf"
+  },
+  "S-Z1105-2": {
+    "name": "《吴越春秋》四部本卷第四转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E5%9B%9B"
+  },
+  "S-Z1105-3": {
+    "name": "四库《吴越春秋》含卷二",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061126_吳越春秋·卷一~卷二.djvu"
+  },
+  "S-Z1105-4": {
+    "name": "四库《吴越春秋》卷二转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B72"
+  },
+  "S-Z1109": {
+    "name": "四库《姑苏志》含卷三十四",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06041705_姑蘇志·卷三十三~卷三十四.djvu"
+  },
+  "S-Z1109-2": {
+    "name": "四库《姑苏志》卷三十四转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A7%91%E8%98%87%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B734"
+  },
+  "S-Z1110": {
+    "name": "《十六国春秋》卷一前赵录",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8D%81%E5%85%AD%E5%9C%8B%E6%98%A5%E7%A7%8B/%E5%8D%B701"
+  },
+  "S-Z1110-2": {
+    "name": "《十六国春秋别本》全篇转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%8D%81%E5%85%AD%E5%9C%8B%E6%98%A5%E7%A7%8B%E5%88%A5%E6%9C%AC"
+  },
+  "S-Z1111": {
+    "name": "四库《十六国春秋》提要及前三卷",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061136_十六國春秋·卷一~卷三.djvu"
+  },
+  "S-Z1111-2": {
+    "name": "四库《十六国春秋》卷四至十",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061137_十六國春秋·卷四~卷十.djvu"
+  },
+  "S-Z1111-3": {
+    "name": "《十六国春秋》卷四前赵录四，识典古籍",
+    "url": "https://www.shidianguji.com/zh/book/7547301915390902291/chapter/1lcroc8ytbk8b"
+  },
+  "S-Z1112": {
+    "name": "汤球辑《十六国春秋纂录校本》附校勘记",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/SSID-12905775_%E5%8D%81%E5%85%AD%E5%9C%8B%E6%98%A5%E7%A7%8B%E7%BA%82%E9%8C%84%E6%A0%A1%E6%9C%AC_%E9%99%84%E6%A0%A1%E5%8B%98%E8%A8%98.pdf"
+  },
+  "S-Z1113": {
+    "name": "汤球辑《十六国春秋辑补》国图本",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/NLC416-06jh008874-2107_%E5%8D%81%E5%85%AD%E5%9C%8B%E6%98%A5%E7%A7%8B%E8%BC%AF%E8%A3%9C.pdf"
+  },
+  "S-Z1114-2": {
+    "name": "《晋书》卷五",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7005"
+  },
+  "S-Z1114-3": {
+    "name": "四库《晋书》卷五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7005"
+  },
+  "S-Z1114-4": {
+    "name": "四库《资治通鉴》卷八十七至八十九",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06057109_資治通鑑·卷八十七~卷八十九.djvu"
+  },
+  "S-Z1114-5": {
+    "name": "《资治通鉴》卷八十九",
+    "url": "https://zh.wikisource.org/zh-hant/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7089"
+  },
+  "S-Z1116": {
+    "name": "四部本《太平御览》含卷六十六",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian247-李昉-太平御覽-136-014.djvu"
+  },
+  "S-Z1116-2": {
+    "name": "《太平御览》卷六十六",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0066"
+  },
+  "S-Z1116-3": {
+    "name": "四库《太平御览》卷六十六转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70066"
+  },
+  "S-Z1116-4": {
+    "name": "《太平御览》四部本卷六十六转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E5%85%AD%E5%8D%81%E5%85%AD"
+  },
+  "S-Z1116-5": {
+    "name": "国图《太平御览》明抄 CBM1490 第十册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC892-CBM1490-372241_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC10%E5%86%8A.pdf"
+  },
+  "S-Z1116-6": {
+    "name": "国图《太平御览》明活字第十六册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/NLC892-CBM0270-367577_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC16%E5%86%8A.pdf"
+  },
+  "S-Z1118-2": {
+    "name": "《太平御览》卷五六〇",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0560"
+  },
+  "S-Z1118-3": {
+    "name": "四库《太平御览》卷五六〇转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70560"
+  },
+  "S-Z1118-4": {
+    "name": "《太平御览》四部本卷五六〇转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%BA%94%E7%99%BE%E5%85%AD%E5%8D%81"
+  },
+  "S-Z1118-5": {
+    "name": "国图《太平御览》明抄 CBM1490 第五十八册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/NLC892-CBM1490-372289_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC58%E5%86%8A.pdf"
+  },
+  "S-Z1118-6": {
+    "name": "国图《太平御览》明活字第一一四册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/NLC892-CBM0270-367675_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC114%E5%86%8A.pdf"
+  },
+  "S-Z1124": {
+    "name": "《广博物志》四库卷十五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%BB%A3%E5%8D%9A%E7%89%A9%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B715"
+  },
+  "S-Z1125": {
+    "name": "《古今说部丛书》第三集第四册，题二版",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/SSID-11568259_%E5%8F%A4%E4%BB%8A%E8%AA%AA%E9%83%A8%E5%8F%A2%E6%9B%B8_%E7%AC%AC3%E9%9B%86_%E7%AC%AC4%E5%86%8A_%E7%AC%AC2%E7%89%88.pdf"
+  },
+  "S-Z1125-2": {
+    "name": "《古今说部丛书》第三集，SSID 12330786",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SSID-12330786_%E5%8F%A4%E4%BB%8A%E8%AA%AA%E9%83%A8%E5%8F%A2%E6%9B%B8_%E7%AC%AC3%E9%9B%86_15.pdf"
+  },
+  "S-Z1126": {
+    "name": "《河大学术丛刊》载张长弓《古代小说珍存》，国立政治大学图书馆藏",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NCCULIB-9900012935F01_%E6%B2%B3%E5%A4%A7%E5%AD%B8%E8%A1%93%E5%8F%A2%E5%88%8A.pdf"
+  },
+  "S-Z1119": {
+    "name": "《孟子》离娄上",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A"
+  },
+  "S-Z1129": {
+    "name": "四库《吴越春秋》卷三至六",
+    "url": "https://commons.wikimedia.org/wiki/File:CADAL06061127_吳越春秋·卷三~卷六.djvu"
+  },
+  "S-Z1129-2": {
+    "name": "《吴越春秋》卷三四库转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B73"
+  },
+  "S-Z1129-3": {
+    "name": "《吴越春秋》卷第五四部转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%BA%94"
+  },
+  "S-Z1137": {
+    "name": "四部本《吴越春秋》卷第三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%89"
+  },
+  "S-Z1137-2": {
+    "name": "四库《吴越春秋》卷一转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%90%B3%E8%B6%8A%E6%98%A5%E7%A7%8B_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B71"
+  },
+  "S-Z1144": {
+    "name": "四库《搜神记》卷十一转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E6%90%9C%E7%A5%9E%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B711"
+  },
+  "S-Z1146": {
+    "name": "《太平御览》四部本含卷三四三",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian286-李昉-太平御覽-136-053.djvu"
+  },
+  "S-Z1146-2": {
+    "name": "《太平御览》卷三四三",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0343"
+  },
+  "S-Z1146-3": {
+    "name": "《太平御览》四部本卷三四三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B8%89"
+  },
+  "S-Z1146-4": {
+    "name": "四库《太平御览》卷三四三转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70343"
+  },
+  "S-Z1146-5": {
+    "name": "国图明活字《太平御览》第七十一册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/NLC892-CBM0270-367632_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC71%E5%86%8A.pdf"
+  },
+  "S-Z1146-6": {
+    "name": "国图明抄《太平御览》CBM1490 第三十八册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/NLC892-CBM1490-372269_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC38%E5%86%8A.pdf"
+  },
+  "S-Z1146-7": {
+    "name": "国图《太平御览》安政二年本第五十六册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NLC892-412000003642-10939_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E7%AC%AC56%E5%86%8A.pdf"
+  },
+  "S-Z1148": {
+    "name": "识典古籍《太平御览》卷三四三",
+    "url": "https://www.shidianguji.com/book/NGJ8924120000010602678/chapter/1lvsdkg807jt6"
+  },
+  "S-Z1151-2": {
+    "name": "《太平御览》卷三六四",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0364"
+  },
+  "S-Z1151-3": {
+    "name": "《太平御览》四部本卷三六四转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E5%9B%9B"
+  },
+  "S-Z1151-4": {
+    "name": "四库《太平御览》卷三六四转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70364"
+  },
+  "S-Z1151-5": {
+    "name": "国图明活字《太平御览》第七十五册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/NLC892-CBM0270-367636_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC75%E5%86%8A.pdf"
+  },
+  "S-Z1151-6": {
+    "name": "国图明抄《太平御览》CBM1490 第四十册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/NLC892-CBM1490-372271_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7%E7%9B%AE%E9%8C%84%E5%8D%81%E4%BA%94%E5%8D%B7_%E7%AC%AC40%E5%86%8A.pdf"
+  },
+  "S-Z1152": {
+    "name": "《太平御览》卷三六五",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0365"
+  },
+  "S-Z1152-2": {
+    "name": "《太平御览》四部本卷三六五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E4%BA%94"
+  },
+  "S-Z1152-3": {
+    "name": "四库《太平御览》卷三六五转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70365"
+  },
+  "S-Z1153": {
+    "name": "《太平御览》四部本含卷三六七",
+    "url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan_Sanbian290-李昉-太平御覽-136-057.djvu"
+  },
+  "S-Z1153-2": {
+    "name": "《太平御览》卷三六七",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD/0367"
+  },
+  "S-Z1153-3": {
+    "name": "《太平御览》四部本卷三六七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%8B%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E4%B8%83"
+  },
+  "S-Z1153-4": {
+    "name": "四库《太平御览》卷三六七转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B70367"
+  },
+  "S-Z1153-5": {
+    "name": "国图明活字《太平御览》第七十六册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/NLC892-CBM0270-367637_%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%E4%B8%80%E5%8D%83%E5%8D%B7_%E6%98%8E%E6%B4%BB%E5%AD%97%E6%9C%AC_%E7%AC%AC76%E5%86%8A.pdf"
+  },
+  "S-Z1154": {
+    "name": "董斯张《广博物志》卷三十二四库转写",
+    "url": "https://zh.wikisource.org/zh-hant/%E5%BB%A3%E5%8D%9A%E7%89%A9%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B732"
+  },
+  "S-Z1154-2": {
+    "name": "识典古籍 · 《广博物志》卷三十二",
+    "url": "https://www.shidianguji.com/zh/book/HY7194/chapter/1kzt6k4mbokdy"
+  },
+  "S-Z1154-3": {
+    "name": "哈佛藏《广博物志》第二十册",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Harvard_drs_430504323_%E5%BB%A3%E5%8D%9A%E7%89%A9%E5%BF%97_v.20.pdf"
+  },
+  "S-Z1156": {
+    "name": "佐野誠子、佐々木聡 · 京都大学人文科学研究所所蔵『天地瑞祥志』第十四翻刻・校注",
+    "url": "https://nagoya.repo.nii.ac.jp/record/21251/files/meidai_chubun_29_5_tdrxz14.pdf"
+  },
+  "S-Z1156-2": {
+    "name": "佐野誠子 · 『天地瑞祥志』所引志怪資料について",
+    "url": "https://nagoya.repo.nii.ac.jp/record/21252/files/meidai_chubun_29_6_tdrxz_zhiguai.pdf"
+  },
+  "S-Z1158": {
+    "name": "佐野诚子 · 《含冤髑髅》原刊",
+    "url": "https://www.litphil.sinica.edu.tw/newsletter/102/102-19-40.pdf"
+  },
+  "S-Z1158-2": {
+    "name": "中研院文哲所 · 《中国文哲研究通讯》第二十六卷第二期",
+    "url": "https://www.litphil.sinica.edu.tw/main/posts/518"
   }
 }
